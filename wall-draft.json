@@ -1,590 +1,588 @@
 {
-  "edition": 28,
-  "level": "High school",
-  "date": "2026-11-21",
-  "dateLabel": "Sat 21 Nov 2026",
-  "week": [
-    {
-      "d": "THU",
-      "t": "NASA: Voyager 1 passed one light-day from Earth on Wednesday evening Singapore time; since 14 Nov it has sent only a bare carrier signal",
-      "id": "silence"
-    },
-    {
-      "d": "SAT",
-      "t": "SpaceX’s CRS-35 Dragon undocked from the station at 1:05 am Singapore time with frozen tumour organoids and a bioprinted blood vessel aboard; splashdown Sunday morning",
-      "id": "crs35"
-    },
-    {
-      "d": "FRI",
-      "t": "NASA: Perseverance has paused science while both its UHF radios are checked; one of Mars Odyssey’s reaction wheels stopped and it spent 4–6 Nov in safe mode",
-      "id": "heartbeat"
-    },
-    {
-      "d": "FRI",
-      "t": "NASA Earth Observatory: Cyclone Xavier peaked at 220 km/h near the Cook Islands, the strongest November cyclone east of the date line on record",
-      "id": "xavier"
-    },
-    {
-      "d": "FRI",
-      "t": "PIB / DST: a mud core from a wetland in Bandhavgarh Tiger Reserve records 2,700 years of the Indian monsoon",
-      "id": "pollen"
-    },
-    {
-      "d": "TUE",
-      "t": "NTU: five Year 4 students’ MealGuard spoon, which steadies hand tremors with a servo, wins the University Category of the Engineering Innovation Challenge 2026",
-      "id": "spoon"
-    }
-  ],
-  "tiles": [
-    {
-      "id": "silence",
-      "dom": "space",
-      "lab": "Space · Voyager 1",
-      "hot": 1,
-      "big": 1,
-      "art": "voyager",
-      "cap": "Voyager 1 is now a full light-day away. And since 14 November it has gone quiet",
-      "num": "25.9 billion km",
-      "nums": "one light-day: the distance light covers in 24 hours, reached by Voyager 1 at 6:16 pm Singapore time on Wednesday 18 November",
-      "p1": "At 6:16 pm Singapore time on Wednesday 18 November, Voyager 1 reached one light-day from Earth, what NASA calls “yet another historic feat”: about 25.9 billion km, or 16.1 billion miles. A radio signal takes a full day to reach it, so NASA’s Voyager team only heard from the probe early on Thursday, about 24 hours after the moment itself. The probe launched in 1977, has been flying for more than 49 years, and left the Sun’s bubble for interstellar space in 2012.",
-      "p2": "The twist in NASA’s Thursday release: since 14 November the spacecraft has sent only a bare carrier signal, no science or engineering data. Engineers can hear it; they just cannot read it.",
-      "deep": [
-        [
-          "What a light-day means",
-          "Light covers about 186,000 miles every second. It reaches the Moon in 1.3 seconds and Neptune in about 4 hours. Voyager 1 is about 20 hours of light beyond Neptune. Send a command today and the earliest possible answer arrives two days later."
-        ],
-        [
-          "How fast, how old",
-          "Voyager 1 moves at about 38,000 mph, which is 61,155 km/h. Its power comes from a nuclear generator that loses about 4 watts a year, so engineers have switched three devices to lower-power alternatives to keep the instruments running until at least the 50th launch anniversaries next summer."
-        ],
-        [
-          "The silence",
-          "On 14 November a Deep Space Network antenna in Canberra locked on and found a carrier wave but no data. The carrier proves the pointing computer and the transmitter work, so the fault is probably in the computer that packages the data. A similar problem in 2023 is guiding the fix; NASA says the diagnosis may take weeks or longer."
-        ],
-        [
-          "In their words",
-          "Suzanne Dodd, Voyager project manager at JPL: “We listen to Voyager 1 every day and send commands to the spacecraft weekly.” Joe Westlake, director of NASA’s Heliophysics Division: “Traveling a light-day is a singular feat for a spacecraft, but Voyager is so much more than a distant traveler.”"
-        ]
-      ],
-      "rel": [
-        "heartbeat",
-        "crs35",
-        "pulsar"
-      ],
-      "src": "NASA / JPL, NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth, 19 Nov 2026 · NASA Voyager blog, 18 Nov 2026",
-      "img": "https://www.nasa.gov/wp-content/uploads/2026/11/voyager-1-light-day-horizontal.png",
-      "credit": "Artist’s concept: NASA/JPL-Caltech"
-    },
-    {
-      "id": "heartbeat",
-      "dom": "space",
-      "lab": "Space · Mars",
-      "hot": 1,
-      "big": 0,
-      "art": "heartbeat",
-      "cap": "Perseverance’s radio missed 25 heartbeats, so the rover switched it off itself",
-      "num": "100 s",
-      "nums": "about how long 25 missed heartbeat pings took before the rover’s fault protection shut the radio down",
-      "p1": "On 30 October the main UHF radio on NASA’s Perseverance rover stopped sending its regular heartbeat ping to the rover’s main computer. After 25 missed pings, about 100 seconds, the rover’s fault protection switched the radio off, moved to the backup radio and went into safe mode. Then engineers found the backup was transmitting at about half its expected power. Both radios are off limits until one is judged safe, so science is paused.",
-      "p2": "Why it matters: the UHF radios are the links that send big batches of data up to the orbiters. Perseverance is talking straight to Earth through its X-band high-gain antenna instead, which is much slower, so new images are on hold. NASA hopes to resume science by the end of November.",
-      "deep": [
-        [
-          "The heartbeat rule",
-          "Steven Lee, the project manager at JPL: “Every time it hears the ping, it resets a counter.” When the counter runs too long, the rover assumes the radio is in trouble and protects itself. The rover is stable and communicating with the team."
-        ],
-        [
-          "Odyssey’s wheel",
-          "Days later NASA’s Mars Odyssey orbiter sat in safe mode from 4 to 6 November after one of its four reaction wheels stopped. Spacecraft steer by spinning these wheels; another failed in 2013, and at least three are needed. Without them Odyssey points itself with hydrazine thrusters, with fuel for one to two months of that. In a test the stalled wheel did move."
-        ],
-        [
-          "Ten times its design",
-          "Odyssey launched in April 2001 and reached Mars in October 2001. It was designed for just over 2.5 years and has now lasted 25, the longest Mars mission ever. It made the first global maps of what Mars is made of and relayed data for Phoenix, Spirit, Opportunity and Curiosity. NASA wants it back at work in the last week of November."
-        ]
-      ],
-      "rel": [
-        "silence",
-        "crs35",
-        "pulsar"
-      ],
-      "src": "NASA Science, Mars blog, NASA’s Perseverance, Odyssey Teams Investigate Technical Issues, 19 Nov 2026 (updated 20 Nov)",
-      "img": "https://assets.science.nasa.gov/content/dam/science/cds/general/images/2024/03/pia04304-mars.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "credit": "Photo: NASA/JPL-Caltech (Viking Orbiter 1 mosaic of Mars)"
-    },
-    {
-      "id": "crs35",
-      "dom": "space",
-      "lab": "Space · Coming home",
-      "hot": 0,
-      "big": 0,
-      "art": "capsule",
-      "cap": "The Dragon left the station at 1:05 am today. Splashdown off California at dawn tomorrow",
-      "num": "6,300 lb",
-      "nums": "more than 6,300 pounds, about 2,860 kg, of cargo the CRS-35 Dragon carried up on 15 October",
-      "p1": "After weather off California scrubbed Wednesday’s attempt, SpaceX’s uncrewed CRS-35 Dragon undocked from the space-facing port of the station’s Harmony module at 12:05 pm US Eastern on Friday 20 November, 1:05 am on Saturday in Singapore, on a command from SpaceX in Hawthorne, California. It then fires its thrusters to move away and is to splash down off California at about 4:55 pm Eastern on Saturday, which is 5:55 am Sunday here. NASA will not stream the splashdown; the result goes on its station blog.",
-      "p2": "Why the wait: the undocking planned for Wednesday 18 November was called off for poor conditions at the California splashdown sites, and Thursday was the next opportunity before Friday worked.",
-      "deep": [
-        [
-          "What is riding home",
-          "A 3D-bioprinted blood vessel construct for research on vascular ageing and heart disease; frozen tumour organoids treated in orbit for cancer research; frozen microbial samples from a test of antibiotic-resistant bacteria in space; and a lighting system tested for supporting astronauts’ sleep, after more than three years aboard. The 19 November station blog adds a spacesuit."
-        ],
-        [
-          "The trip up",
-          "Dragon arrived on 15 October, two days after launching on a Falcon 9 from Space Launch Complex 40 at Cape Canaveral, carrying more than 6,300 pounds of cargo."
-        ],
-        [
-          "The next truck",
-          "Northrop Grumman’s CRS-25 Cygnus XL is set to launch on a Falcon 9 from the same pad no earlier than 10:47 am Eastern on Sunday 29 November, 11:47 pm Singapore time, with about 11,000 pounds of cargo. Astronauts Jessica Watkins and Luke Delaney are to catch it with the Canadarm2 at 2:35 am Eastern on Tuesday 1 December, 3:35 pm here."
-        ]
-      ],
-      "rel": [
-        "silence",
-        "heartbeat",
-        "xavier"
-      ],
-      "src": "NASA station blog, Dragon Undocks from Station Packed With Science and Cargo, 20 Nov 2026 · NASA advisory M26-087 · NASA, CRS-25 coverage advisory, 18 Nov 2026",
-      "img": "https://images-assets.nasa.gov/image/iss075e0226575/iss075e0226575~large.jpg",
-      "credit": "Photo: NASA (Dragon approaching the station, 15 Oct 2026)"
-    },
-    {
-      "id": "pulsar",
-      "dom": "numbers",
-      "lab": "Numbers · Pulsar hunt",
-      "hot": 0,
-      "big": 0,
-      "art": "pulsar",
-      "cap": "A search that needed 600 years of computer time now takes 10 hours, via code-breaker maths",
-      "num": "261",
-      "nums": "spins per second of PSR J1622−7204, a rapidly spinning neutron star, found in 15 years of public Fermi gamma-ray data",
-      "p1": "A pulsar is a rapidly spinning neutron star that sweeps beams of radiation toward Earth, like a lighthouse. Finding one in gamma-ray data means guessing its spin rate, its position and how its spin slows, all at once, with millions of trials in each direction. An international team recast that search as a famous puzzle from cryptography, finding the shortest vector in a high-dimensional lattice, and found PSR J1622−7204, spinning 261 times a second, in about 10 hours on a standard processor. The older method had failed on the same object despite about 600 years of processor time.",
-      "p2": "Why it works: Dotan Gazith and Barak Zackay of the Weizmann Institute borrowed the lattice trick used in code-breaking and satellite navigation. Gazith: “We have nothing to do with cryptography in our analysis here.” The paper is in Physical Review Letters.",
-      "deep": [
-        [
-          "Four dimensions of guessing",
-          "Lead author Daniel Pook-Kolb of the Max Planck Institute for Gravitational Physics: “We have a four-dimensional grid, and we must search each direction with millions of trials in it.” The new method is roughly a million times faster than the old one."
-        ],
-        [
-          "Open data",
-          "Fermi launched in 2008 and scans the whole sky every three hours; its catalogue has grown from a few hundred sources to thousands. All of its data is public. Elizabeth Hays, Fermi project scientist at NASA Goddard: “Any search that one team is doing, another team can just go and do that and check the search.”"
-        ],
-        [
-          "Next",
-          "Pulsars with a companion star are even harder to find. The team thinks tens or maybe even hundreds hide in the Fermi data and plans to hunt them with Einstein@Home, the volunteer computing project."
-        ]
-      ],
-      "rel": [
-        "silence",
-        "timepix",
-        "peel"
-      ],
-      "src": "NASA Science, Open Science, NASA Science Data Powers New Method to Discover Hard-to-Find Pulsars, 19 Nov 2026 (Amanda Moon Adams)",
-      "img": "https://assets.science.nasa.gov/content/dam/science/cds/general/images/2023/05/screenshot-2023-06-06-at-2.57.05-pm.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
-      "credit": "Artist’s impression of Fermi: NASA Goddard / Chris Smith (USRA/GESTAR)"
-    },
-    {
-      "id": "xavier",
-      "dom": "earth",
-      "lab": "Earth · Cyclone",
-      "hot": 0,
-      "big": 0,
-      "art": "cyclone",
-      "cap": "220 km/h near the Cook Islands: the strongest November cyclone east of the date line yet",
-      "num": "220 km/h",
-      "nums": "peak winds of Tropical Cyclone Xavier on Tuesday 17 November, Category 5 on the regional scale",
-      "p1": "The Fiji Meteorological Service began tracking a slow-moving disturbance northeast of Samoa and the Cook Islands on Saturday 15 November. Over 29 °C water and with little wind shear it intensified rapidly. NASA’s Aqua satellite caught it at 02:53 UTC on 17 November, 10:53 am Singapore time, with winds of about 195 km/h; later that day they peaked at 220 km/h, Category 5 on the regional scale and Category 4 on the Saffir-Simpson scale. It damaged homes and cut power in the northern Cook Islands, then weakened in dry air and stronger wind shear.",
-      "p2": "Why it is unusual: Colorado State University’s Phil Klotzbach calls Xavier the strongest November tropical cyclone east of the International Date Line on record. Storms forming east of the date line fit this year’s El Niño pattern.",
-      "deep": [
-        [
-          "The fuel",
-          "The Earth Observatory’s story names two ingredients: sea surface temperatures of 29 °C, bath-warm, and low wind shear, little change in the wind between low and high altitude, which let Xavier intensify rapidly."
-        ],
-        [
-          "The season ahead",
-          "Xavier is the second named storm of the Southwest Pacific season, after Wati in October. The Fiji Meteorological Service expects 11 to 15 named cyclones this season, with the greatest risk east of the date line; activity usually peaks in February."
-        ],
-        [
-          "Who took the picture",
-          "The MODIS instrument on NASA’s Aqua satellite imaged a compact storm with spiralling white cloud bands over blue ocean. NASA Earth Observatory image by Lauren Dauphin; story by Adam Voiland."
-        ]
-      ],
-      "rel": [
-        "atacama",
-        "pollen",
-        "crs35"
-      ],
-      "src": "NASA Earth Observatory, The Stormy Southwest Pacific, 20 Nov 2026",
-      "img": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/the-stormy-southwest-pacific--/cyclonexavier_amo_20261116_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "credit": "Photo: NASA Earth Observatory / Lauren Dauphin, MODIS on Aqua"
-    },
-    {
-      "id": "atacama",
-      "dom": "earth",
-      "lab": "Earth · Desert bloom",
-      "hot": 0,
-      "big": 0,
-      "art": "bloom",
-      "cap": "One of the driest places on Earth turned purple, and Landsat saw it from orbit",
-      "num": "13",
-      "nums": "the number of Atacama blooms counted between 1981 and 2015 in one 2019 paper; this year’s may be the most extensive flowering of the satellite era",
-      "p1": "Chile’s Atacama is one of the driest places on Earth. From mid-July 2026 a string of atmospheric-river storms brought one of the heaviest July rain events in decades, and in August back-to-back storms even dropped snow on parts of the desert. Dormant seeds woke up. Landsat 8 imaged the hills about 30 km southwest of Copiapó on 14 September and Landsat 9 again on 24 October: hillsides streaked red-purple, most likely Cistanthe longiscapa, with green patches; a second site about 50 km southwest showed white Nolana baccata flowers in September.",
-      "p2": "Why now: a strengthening El Niño weakened the subtropical Pacific high and pushed the Southern Hemisphere storm track toward the equator, so storms that normally pass to the south reached the desert.",
-      "deep": [
-        [
-          "Biggest yet?",
-          "Plant geographer Andres Moreira-Muñoz of the Pontificia Universidad Católica de Valparaíso says the 2026 bloom appears to be “the most significant to date—in terms of its extent, intensity, and duration,” at least since remote sensing began."
-        ],
-        [
-          "Two sites, two colours",
-          "About 30 km southwest of Copiapó the red-purple Cistanthe dominated. About 50 km southwest, white Nolana blooms in September gave way to Cistanthe in October. Ground photos were taken on 24 September and 24 October."
-        ],
-        [
-          "A rare event",
-          "A 2014 paper used Landsat to map flowering near Copiapó, and a 2019 paper identified 13 blooms between 1981 and 2015. The Earth Observatory images are by Michala Garrison, using Landsat data from the US Geological Survey."
-        ]
-      ],
-      "rel": [
-        "xavier",
-        "pollen",
-        "heartbeat"
-      ],
-      "src": "NASA Earth Observatory, El Niño Rains Paint the Atacama, 19 Nov 2026 (Kathryn Hansen)",
-      "img": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/el-niño-rains-paint-the-atacama/atacamabloom_oli2_20261024_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "credit": "Photo: NASA Earth Observatory / Michala Garrison, Landsat 9 (USGS)"
-    },
-    {
-      "id": "pollen",
-      "dom": "earth",
-      "lab": "India · Monsoon history",
-      "hot": 0,
-      "big": 0,
-      "art": "core",
-      "cap": "One tube of mud from a tiger reserve holds 2,700 years of the Indian monsoon",
-      "num": "1,100 mm",
-      "nums": "around 1,100 to 1,200 mm of rain a year or more, which the dense Sal forest of 2,700 to 2,300 years ago implies for central India",
-      "p1": "Scientists at the Birbal Sahni Institute of Palaeosciences in Lucknow took a sediment core from the Chakradhara Wetland inside Bandhavgarh Tiger Reserve in Madhya Pradesh. They sliced it, radiocarbon-dated the layers and identified the pollen grains trapped in each slice. Between 2,700 and 2,300 years ago a strong monsoon supported dense moist forest dominated by Sal (Shorea robusta), which needs about 1,100 to 1,200 mm of rain a year or more. From 820 to 400 years ago the monsoon weakened: moist forest shrank, dry deciduous plants spread, and cereal pollen increased, a sign of farming.",
-      "p2": "Why now: the result was published in Quaternary Research and released by PIB on Friday 20 November. Over the last 400 years a strengthening monsoon let the moist forest recover, which the team reads as evidence that tropical forests can regenerate when the climate favours them.",
-      "deep": [
-        [
-          "How pollen keeps time",
-          "The team divided the core into segments, radiocarbon-dated them and identified the pollen in each. Which plants dominate a layer tells what forest grew: Sal forest implies around 1,100 to 1,200 mm of rain a year or more."
-        ],
-        [
-          "Checking against models",
-          "The team, Dr Anjali Trivedi, Anupam Nag and Prof. M. G. Thakkar, compared the pollen record with Earth System Palaeoclimate Simulation models covering the past three millennia. The reserve sits in India’s Core Monsoon Zone, where PIB says high-resolution climate records of the last few thousand years are scarce."
-        ],
-        [
-          "Where exactly",
-          "Chakradhara Wetland lies inside Bandhavgarh Tiger Reserve in Umaria district, in the north-east of Madhya Pradesh. The Birbal Sahni Institute of Palaeosciences is an autonomous institute of the Department of Science and Technology."
-        ]
-      ],
-      "rel": [
-        "atacama",
-        "xavier",
-        "quake"
-      ],
-      "src": "PIB / Department of Science and Technology, Pollen from wetland of Bandhavgarh Tiger Reserve, 20 Nov 2026 · Quaternary Research, doi 10.1017/qua.2026.10093",
-      "img": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/nov/image001_20261120151443_6a7139.jpg",
-      "credit": "Image: BSIP via PIB (elevation model of Bandhavgarh Tiger Reserve)"
-    },
-    {
-      "id": "peel",
-      "dom": "matter",
-      "lab": "Physics · Electricity",
-      "hot": 1,
-      "big": 0,
-      "art": "peel",
-      "cap": "Peel two strips of tape off a table and they push apart. Feynman says why that matters",
-      "num": "1%",
-      "nums": "if two people at arm’s length each had 1% more electrons than protons, Feynman says the push between them could lift the whole Earth",
-      "p1": "The Exploratorium’s Electroscope: press two 10 cm strips of Scotch Magic Tape onto a table, leaving one end hanging over the edge as a handle, peel them off quickly and hang one from each of two straws stuck in clay-filled cups. Bring them face to face from about 15 cm. They swing apart. Now make a sandwich of two strips, sticky on smooth, rip them apart fast and hang them: these two attract. Peeling is a tug-of-war for electrons; two strips peeled the same way end up with the same charge and repel, while the sandwich leaves one strip with extra electrons and the other short of them.",
-      "p2": "Why Feynman cares: in Volume II of his lectures he works out that if you and a friend stood at arm’s length and each had just 1% more electrons than protons, the repulsion would be enough to lift a weight equal to the entire Earth. Matter is balanced to better than one part in 10^25, which is why you never notice.",
-      "deep": [
-        [
-          "Tell plus from minus",
-          "Run a plastic comb through your hair and bring it near each strip. A combed comb carries extra electrons. The strip it pushes away is negative; the strip it pulls toward it is positive or neutral. Then bring your hand near: a neutral hand attracts a charged strip, because the charge shifts electrons inside your skin. The charge leaks away after a few minutes."
-        ],
-        [
-          "How big are these forces?",
-          "Feynman, Volume I: the electrical repulsion between two electrons is 4.17 × 10^42 times their gravitational attraction. Two grains of sand a millimetre across, 30 metres apart, would pull with a force of three million tons if their charges did not cancel."
-        ],
-        [
-          "If the tape will not charge",
-          "Some table tops do not work. Stick a strip to cardboard, lay a second strip over it and peel the top one off instead. The Exploratorium says not to substitute other brands the first time."
-        ]
-      ],
-      "rel": [
-        "timepix",
-        "mirrorhand",
-        "kbpc"
-      ],
-      "src": "Exploratorium Science Snacks, Electroscope · The Feynman Lectures on Physics, Vol. II Ch. 1 and Vol. I Ch. 2 and 7"
-    },
-    {
-      "id": "timepix",
-      "dom": "matter",
-      "lab": "Physics · Particles",
-      "hot": 0,
-      "big": 0,
-      "art": "pixels",
-      "cap": "CERN is lending particle detectors to schools in ten countries. India is one of them",
-      "num": "4,000",
-      "nums": "young people aged 10 to 18 that the first cycle of CERN’s TIMEPIX@school programme is meant to reach, through 50 schools and 120 teachers",
-      "p1": "A Timepix chip is a pixel detector born in CERN’s Medipix2 Collaboration: it lets young people visualise and investigate radiation that would otherwise be invisible. On 16 November CERN named the first ten hubs of its TIMEPIX@school programme, one each in Brazil, France, Germany, Greece, India, Italy, Portugal, Slovenia, Spain and the UK, picked from 108 applications from 31 countries. Each hub borrows kits for free, gets online training and works with partner schools for ages 10 to 18.",
-      "p2": "Why it is a big deal: the first cycle is meant to reach 50 schools, 120 teachers and 4,000 young people, with a target of more than 20,000 by 2030 and particular emphasis on female pupils and schools in communities under-served and under-represented in STEM.",
-      "deep": [
-        [
-          "What you would see",
-          "CERN says the kits let young people visualise and investigate radiation that would otherwise be invisible, using pixel detectors originally developed for CERN experiments; related detector technology is used from high-energy physics and medicine to aerospace and art."
-        ],
-        [
-          "Who pays",
-          "The programme is backed by the CERN & Society Foundation, which is looking for more donors to grow it. CERN’s teacher programmes already host about 1,000 teachers a year, and its Beamline for Schools competition reaches about 4,500 high-school pupils a year."
-        ],
-        [
-          "Hub, not a shop",
-          "Hubs can be schools, universities, institutes or research centres. CERN’s announcement gives no detail yet on which Indian institution hosts the hub."
-        ]
-      ],
-      "rel": [
-        "peel",
-        "pulsar",
-        "silence"
-      ],
-      "src": "CERN, TIMEPIX@school programme announcement (Rita Pinho), 16 Nov 2026",
-      "img": "https://home.cern/wp-content/uploads/2026/11/202408-186_033.jpg",
-      "credit": "Photo: CERN"
-    },
-    {
-      "id": "kbpc",
-      "dom": "gadgets",
-      "lab": "Gadgets · TIME 2026",
-      "hot": 0,
-      "big": 0,
-      "art": "kbpc",
-      "cap": "A full Windows PC hiding inside a 670 g keyboard. Plug in a screen and it is a desktop",
-      "num": "18 mm",
-      "nums": "the thickness of HP’s EliteBoard G1a, a complete computer measuring 358 × 119 × 18 mm and weighing about 670 g",
-      "p1": "HP’s EliteBoard G1a is a full-size keyboard with a number pad that is secretly a whole computer: an AMD Ryzen AI processor (Ryzen AI 5 330, AI 5 340 or AI 7 PRO 350) with a neural unit rated at up to 50 TOPS, 16 GB of DDR5-5600 memory in two slots you can upgrade to 32 GB, a 512 GB NVMe drive you can swap for up to 2 TB, Wi-Fi 7 and Bluetooth 6.0. Two USB-C ports carry power and video, one at 40 Gbps and one at 10 Gbps. Plug it into any monitor and it is a desktop. There is no touchpad; HP ships a wireless mouse.",
-      "p2": "Why TIME picked it: a computer you carry like a keyboard, for people who hop between desks, weighing less than two pounds. The optional built-in battery is 32 Wh, which HP says is not meant for all-day use away from the mains.",
-      "deep": [
-        [
-          "What the tester measured",
-          "Tony Polanco of Tom’s Guide ran a Ryzen 7 PRO 350 unit with 32 GB. Geekbench scored 2,793 single-core and 11,424 multi-core; copying 25 GB of files took 16.8 s; converting a 4K video to 1080p took 5 min 41 s; the 3DMark Night Raid score was 20,336 against about 30,000 for comparable laptops; the battery lasted 2 h 26 min driving a portable monitor."
-        ],
-        [
-          "What they found wrong",
-          "Polanco: “a steep ask for something so niche,” the membrane key switches are “a bummer,” and “this isn’t a gaming machine.” Anthony Spadafora, also of Tom’s Guide, said the number pad “feels like wasted space” and that the membrane keyboard was “the real deal-breaker” for him. The US price starts at $1,549."
-        ],
-        [
-          "The engineering inside",
-          "The case is at least 90% recycled steel and the fan is rated at 38 dB or less. The keyboard deck, memory, drive, battery and speakers are tool-free replaceable; HP says a repair takes under ten minutes. The keyboard is spill-resistant."
-        ]
-      ],
-      "rel": [
-        "wallpaper",
-        "spoon",
-        "peel"
-      ],
-      "src": "TIME Best Inventions 2026 (Martin Cizmar) · HP, EliteBoard G1a product page · Tom’s Guide, Tony Polanco (updated 7 May 2026) and Anthony Spadafora (12 Jan 2026)"
-    },
-    {
-      "id": "wallpaper",
-      "dom": "gadgets",
-      "lab": "Gadgets · Wallpaper TV",
-      "hot": 1,
-      "big": 0,
-      "art": "wallpaper",
-      "cap": "A 77-inch TV about 1 cm thick, hung like a poster, fed by a wireless box 10 m away",
-      "num": "9.95 mm",
-      "nums": "the depth of LG’s 77-inch OLED evo AI W6 panel, which weighs 20.2 kg without a stand",
-      "p1": "LG’s W6 is an OLED television 9.95 mm deep, 1,713 mm wide and 988 mm tall, that hangs flat on a wall with no signal cables running to it. The HDMI signals go into a separate Zero Connect Box (LG’s sheet lists four HDMI inputs that take 4K at 120 Hz, Ethernet, USB and two antenna sockets) that can sit up to 10 m away and sends the picture wirelessly at 4K resolution and up to 165 Hz. The panel runs at 120 Hz natively and up to 165 Hz with variable refresh rate, with a response time under 0.1 ms.",
-      "p2": "Why TIME picked it: LG’s original Wallpaper TV, the W7 of 2017, was too thin to hold the hardware that makes a TV smart, so it needed a separate box wired to it, which buyers hid in their walls. The W6 is 4 mm thicker to fit the hardware that talks to the wireless box, and the box can go across the room.",
-      "deep": [
-        [
-          "The engineering inside",
-          "LG’s Singapore specification sheet lists a 3,840 × 2,160 OLED panel, a peak brightness LG rates at 3.9 times a conventional OLED (its own measurement on a 3% window of the screen), 4.2-channel 60 W speakers, and a Zero Connect Box with four HDMI inputs that it says sends visually lossless 4K at up to 165 Hz over the air."
-        ],
-        [
-          "What reviewers found wrong",
-          "Nick Pino of Tom’s Guide, who saw it at CES, notes that every brightness figure so far is LG’s own; his estimate of about 2,340 nits on a 10% window is a calculation, not a measurement. On the price, $5,499 for the 77-inch and $7,499 for the 83-inch, he writes that “it’s not exactly cheap by any stretch of the imagination,” and that “you don’t have to pay such a steep premium just for Hyper Radiant Color technology,” a similar version of which LG’s cheaper C6 and G6 have."
-        ],
-        [
-          "A number to test",
-          "Measure your own phone’s thickness with a ruler and compare it with 9.95 mm. Then stand the ruler against the family TV and measure its depth, and picture a 77-inch screen that thin."
-        ]
-      ],
-      "rel": [
-        "kbpc",
-        "spoon",
-        "peel"
-      ],
-      "src": "TIME Best Inventions 2026 (Justin Pot) · LG Singapore, OLED77W6PSA specifications · Tom’s Guide, Nick Pino, 5 Jan and 22 Apr 2026"
-    },
-    {
-      "id": "spoon",
-      "dom": "sg",
-      "lab": "Singapore · NTU",
-      "hot": 0,
-      "big": 0,
-      "art": "spoon",
-      "cap": "A spoon with a motion sensor and a servo that moves against your hand’s tremor",
-      "num": "40+",
-      "nums": "university teams beaten by five NTU Year 4 students at the Engineering Innovation Challenge 2026, first prize S$5,000",
-      "p1": "MealGuard is a spoon packed with sensors, built by five Year 4 NTU students. A motion sensor detects hand tremors and a servo motor moves the spoon the opposite way so the spoon stays steady. A colour sensor reads a saliva test strip to track glucose. Sound and force sensors notice coughing during a meal and compute a “cough-to-feed ratio”. Everything runs on one microcontroller and streams to a phone app for the user and their carers. On 17 November NTU reported it had been named Champion of the University Category at the Engineering Innovation Challenge 2026, run by the Institution of Engineers, Singapore for National Engineers Day.",
-      "p2": "Why they built it: team lead Lee JiaTian Jessica says MealGuard “was inspired by our own family members who experience hand tremors and difficulties eating independently.”",
-      "deep": [
-        [
-          "Who did what",
-          "Jessica, from Mechanical Engineering, led the tremor control. Chow Ven Yan built the app; Eileen Fun and Tee Jie Xi did the sound and force sensing; Yap Xin Rou did the colour and glucose sensing. The last four are from the School of Chemistry, Chemical Engineering and Biotechnology. Their mentor was Professor Domenico Campolo, co-director of the R3 Institute Singapore."
-        ],
-        [
-          "Breadboard to 3D print",
-          "The team built the electronics on a breadboard first, then designed a housing in CAD and 3D-printed it. Ven Yan’s advice: “Think big, trust the process, and never give up.”"
-        ],
-        [
-          "Three jobs, one chip",
-          "NTU lists three functions in one spoon: tremor cancelling, glucose trend tracking from a saliva strip, and cough detection during meals, all handled by a single microcontroller that streams to the companion app."
-        ]
-      ],
-      "rel": [
-        "quake",
-        "kbpc",
-        "mirrorhand"
-      ],
-      "src": "NTU School of Mechanical and Aerospace Engineering, NTU students develop smart spoon for safer, more independent meals, 17 Nov 2026",
-      "img": "https://www.ntu.edu.sg/media/images/librariesprovider122/outreach-photo/ned-eic-2026/receive-award.png?sfvrsn=b7578ad3_1",
-      "credit": "Photo: NTU Singapore / MAE"
-    },
-    {
-      "id": "quake",
-      "dom": "sg",
-      "lab": "Singapore · NTU in Flores",
-      "hot": 0,
-      "big": 0,
-      "art": "quake",
-      "cap": "After a 7.7 quake, NTU flew a mini drone through damaged schools to check their condition",
-      "num": "7.7",
-      "nums": "the magnitude of the earthquake off Flores island, Indonesia, in August 2026",
-      "p1": "In August 2026 a magnitude 7.7 earthquake struck off Flores island in East Nusa Tenggara, Indonesia. In November Assistant Professor Fu Yuguang and Dr Yu Xuewen of NTU’s School of Civil and Environmental Engineering went there with Institut Teknologi Bandung and Indonesia’s National Research and Innovation Agency to test two devices in real post-disaster conditions. At RSUD Aeramo, a hospital being rebuilt, they installed two LiftNode units, low-cost Internet-of-Things sensing boxes that process data on the spot, to watch for aftershocks continuously and remotely.",
-      "p2": "The drone: SmartBee, a miniature drone for confined spaces, flew indoors through several local high schools and an office building to explore its potential for assessing building condition after an earthquake.",
-      "deep": [
-        [
-          "Why a hospital, schools and offices",
-          "NTU calls the hospital, schools and government offices critical infrastructure, assessed to establish their condition and safety. NTU says the deployment tested the devices where resources may be limited and operating conditions unpredictable."
-        ],
-        [
-          "Edge intelligence",
-          "NTU describes the LiftNode units as low-cost, edge-intelligent Internet of Things sensing platforms: the box itself does the processing for continuous remote aftershock monitoring. Two students, Cui Shuaiwen and Wen Jiaru, supported the team remotely."
-        ],
-        [
-          "Shake tables",
-          "In the same week NTU reported that a team from the same school placed fifth and won three awards at IDEERS 2026 in Taipei, where models are shaken on a shake table with simulated earthquake ground motions; theirs used a two-directional base isolation system and a tree-inspired 3D-printed façade."
-        ]
-      ],
-      "rel": [
-        "spoon",
-        "pollen",
-        "xavier"
-      ],
-      "src": "NTU School of Civil and Environmental Engineering, NTU CEE Researchers Conduct Field Deployment in Flores, Indonesia, 15 Nov 2026 · NTU CEE, IDEERS 2026, 18 Nov 2026",
-      "img": "https://www.ntu.edu.sg/media/images/librariesprovider117/news/y2026/site-visit-flores-2026_image-1_1080.jpg?sfvrsn=d1ac5487_1",
-      "credit": "Photo: NTU Singapore / CEE (field visit to RSUD Aeramo, Flores)"
-    },
-    {
-      "id": "mirrorhand",
-      "dom": "try",
-      "lab": "Try it · 2 min",
-      "hot": 0,
-      "big": 0,
-      "art": "mirrorhand",
-      "cap": "Stand a mirror between your hands and your brain will believe the wrong one",
-      "num": "2",
-      "nums": "hands, one seen and one hidden; your brain merges them into one",
-      "p1": "Stand a flat mirror upright on a table so it faces to one side. Put your right hand in front of the reflective side and your left hand behind the mirror, hidden. Look only at the reflection, which looks exactly like your left hand. Snap the fingers of both hands together, then stop one hand. Ask someone to drop a small object into the hidden hand while you watch the reflection.",
-      "p2": "What happens: your brain takes the reflected hand for the hidden one. Your nerves say the hidden hand is moving, or has just caught something, while your eyes say the hand you are watching is still. The mismatch feels strange, and that is the point.",
-      "deep": [
-        [
-          "Why it works",
-          "When you move a hand your brain expects to see it move, and nerve signals from that hand confirm it. The mirror shows a hand that stays still, and the clash between nerves and eyes is what feels so strange."
-        ],
-        [
-          "Where it is used",
-          "The Exploratorium notes that mirror therapy, built on this illusion, helps some amputees with phantom-limb pain and some stroke patients regain movement."
-        ],
-        [
-          "Variations",
-          "Move only the hidden hand while the seen hand stays still. Try other hand movements while watching the reflection. Hold the mirror by handles instead of standing it on the table."
-        ]
-      ],
-      "rel": [
-        "speech",
-        "peel",
-        "spoon"
-      ],
-      "src": "Exploratorium Science Snacks, Mirrorly a Window"
-    },
-    {
-      "id": "speech",
-      "dom": "mind",
-      "lab": "Mind · Speech",
-      "hot": 0,
-      "big": 0,
-      "art": "speech",
-      "cap": "Every word you say starts in a patch of brain above your left ear, a quarter second early",
-      "num": "¼ s",
-      "nums": "about how long before a word is spoken that the left posterior superior temporal gyrus fires",
-      "p1": "In 1874 Carl Wernicke described a region of the left temporal lobe needed to understand speech. Some people with damage there also had trouble producing words, and for 150 years nobody could say why a hearing area should matter for talking. Edward Chang’s team at the University of California, San Francisco recorded brain activity in 28 people during surgery for epilepsy or tumours. The region fired while they listened, and fired again about a quarter of a second before they spoke each word. Stimulating only that spot just before speaking disrupted the words.",
-      "p2": "Chang: “Every word that you have said today began in that small part above your left ear about a quarter of a second before you said it.” The results were presented on Sunday 15 November at the Society for Neuroscience meeting and published in Science on 19 November.",
-      "deep": [
-        [
-          "Cat versus caterpillar",
-          "Cells there preferred certain kinds of words. Matthew Leonard of UCSF: “It’s more active when you’re about to say the word caterpillar than when you’re about to say the word cat.”"
-        ],
-        [
-          "Reading intentions",
-          "Implants in two paralysed volunteers picked up both what they heard and what they intended to say, which points toward speech-restoring devices that read a single region. Jeffrey Binder of the Medical College of Wisconsin: the work “provides convincing evidence that this brain spot is critical for speech production.”"
-        ],
-        [
-          "Find it on yourself",
-          "Put a finger just above your left ear. The region is under the skull there, in the back part of the upper temporal lobe. Say a long word and a short one and remember the signal left before you heard yourself."
-        ]
-      ],
-      "rel": [
-        "mirrorhand",
-        "aicraft",
-        "spoon"
-      ],
-      "src": "Science News, Laura Sanders, 19 Nov 2026 · A. Silva et al., Science, 19 Nov 2026, doi 10.1126/science.aef8963"
-    },
-    {
-      "id": "aicraft",
-      "dom": "usingai",
-      "lab": "Using AI · Quote",
-      "art": "aicraft",
-      "hot": 0,
-      "big": 0,
-      "cap": "“Outsource the crap, not the craft”",
-      "p1": "Behavioural scientist Benjamin Lira Luttges at the University of Pennsylvania put it in six words. Do not hand over the things you enjoy and that give you meaning, he says, and decide which skills you want to protect. Trent Cash, a behavioural scientist at the University of Waterloo, adds the mechanism: if we offload a specific skill to AI, we are probably not going to retain that skill particularly well.",
-      "p2": "Why it is not scary: Cash also says humans are resilient, and he does not think AI is going to suddenly turn our brains to mush.",
-      "deep": [
-        [
-          "The doctors who forgot",
-          "Doctors used an AI tool for three months to spot growths during colonoscopies. Back on their own, they did not detect the growths as well."
-        ],
-        [
-          "The readers who gave up",
-          "People who used an AI tool to solve SAT questions were more likely to skip questions once the help was removed. The researchers called that particularly concerning, because persistence is key for learning."
-        ],
-        [
-          "Your list",
-          "Write down three skills you want to be yours at 20. Those never get outsourced. Everything else is fair game."
-        ]
-      ],
-      "rel": [
-        "speech",
-        "kbpc",
-        "pulsar"
-      ],
-      "src": "Science News Explores, “Is AI making us dumber? Depends how it’s used”, Meghan Rosen, 13 Oct 2026 · Cash et al., Trends in Cognitive Sciences, Aug 2026 · Lira et al., arXiv preprint, Feb 2026"
-    }
-  ]
+ "edition": 29,
+ "level": "High school",
+ "date": "2026-11-28",
+ "dateLabel": "Sat 28 Nov 2026",
+ "week": [
+  {
+   "d": "TUE",
+   "t": "NASA: seven science cameras are now bolted onto Dragonfly, the rotorcraft bound for Saturn’s moon Titan in July 2028",
+   "id": "dragoncam"
+  },
+  {
+   "d": "MON",
+   "t": "NASA: one of the ESCAPADE probes sent back its farewell photo of Earth, taken about 62,000 km out, three hours after its slingshot",
+   "id": "farewell"
+  },
+  {
+   "d": "MON",
+   "t": "Science News: the Riemann hypothesis, open since 1859, appears to be solved; the proof runs to 250,000 pages and a group of mathematicians disputes it",
+   "id": "zeta"
+  },
+  {
+   "d": "TUE",
+   "t": "NASA Earth Observatory: an undersea eruption added about 50 hectares to Iwo Jima; Landsat 9 shot the before and after",
+   "id": "newland"
+  },
+  {
+   "d": "WED",
+   "t": "NUS: the St John’s Island lab becomes the National Marine Research Station, with a new ship on the way and 20-plus species new to science found in local waters",
+   "id": "nmrs"
+  },
+  {
+   "d": "SUN",
+   "t": "Tomorrow 11:47 pm Singapore time: a Cygnus XL named after Jim Lovell launches to the station with about 5,000 kg of cargo; robot-arm capture Tuesday 3:35 pm",
+   "id": "cygnus"
+  }
+ ],
+ "tiles": [
+  {
+   "id": "dragoncam",
+   "dom": "space",
+   "lab": "Space · Titan",
+   "hot": 1,
+   "big": 1,
+   "art": "dragoncam",
+   "cap": "Seven cameras just got screwed onto the drone that will fly on Titan. One is a microscope",
+   "num": "−290 °F",
+   "nums": "the air temperature on Titan (about −179 °C); each camera looks out through a window in a foam box that keeps it from freezing",
+   "p1": "NASA’s Dragonfly is a car-sized rotorcraft that will fly from place to place on Saturn’s moon Titan. On 24 November NASA said its seven science cameras, built by Malin Space Science Systems and together called DragonCam, had been installed in insulated housings and tested by mid-November. Two navigation cameras from the same company went on over the summer. A photo on NASA’s page shows technicians Chad Cook and Seth Harvey fitting the microscopic imager at the Johns Hopkins Applied Physics Laboratory on 6 November.",
+   "p2": "Why it matters: a drone on another world has to see where it is going, where it can land, and what it has picked up. These nine cameras are how it will do all three. Launch is in July 2028; arrival at Titan in late 2034.",
+   "deep": [
+    [
+     "What each camera does",
+     "The forward wide-angle camera has a 90-degree field of view; a medium-angle camera overlaps it at higher resolution, so together they give a stereo view, the way your two eyes do. Two side-mounted wide-angle cameras build panoramas. Two point straight down to judge whether a landing spot is safe."
+    ],
+    [
+     "The microscope",
+     "A high-resolution microscopic imager points at the spot where the DrACO drill will take samples, to photograph sand grains a millimetre across. Carolyn Ernst, the DragonCam instrument scientist at APL: “DragonCam will give us critical context for the samples collected by DrACO.”"
+    ],
+    [
+     "A torch for an eight-day night",
+     "An LED array built at APL spans infrared to ultraviolet. Under UV light some organic molecules fluoresce, so Dragonfly can go looking for Titan’s chemistry glowing in the dark during the moon’s night, which lasts nearly eight Earth days."
+    ],
+    [
+     "In their words",
+     "Michael Ravine, DragonCam development manager at Malin Space Science Systems, says the cameras will be “our eyes to see and explore this whole new world.” The other instruments (DraGNS, DraGMet, DraMS and DrACO) are due to be fitted over the next several months."
+    ]
+   ],
+   "rel": [
+    "farewell",
+    "cygnus",
+    "spaghetti"
+   ],
+   "src": "NASA Science, NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes, 24 Nov 2026 (Erin Morton)",
+   "img": "https://assets.science.nasa.gov/content/dam/science/missions/dragonfly/WACmosiac.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+   "credit": "Image: NASA/Johns Hopkins APL/MSSS (DragonCam wide-angle test panorama)"
+  },
+  {
+   "id": "farewell",
+   "dom": "space",
+   "lab": "Space · Goodbye, Earth",
+   "hot": 1,
+   "big": 0,
+   "art": "farewell",
+   "cap": "A probe that will never return took a last photo of home, its own solar panel in shot",
+   "num": "38,500 miles",
+   "nums": "about 62,000 km: how far one of NASA’s twin ESCAPADE probes was from Earth when it took its farewell picture, roughly three hours after closest approach",
+   "p1": "On 23 November NASA published the parting images from one of the two ESCAPADE spacecraft, which swung past Earth on 9 November and used an engine burn plus Earth’s gravity to set off on a 10-month journey to Mars. The visible-light picture was taken from about 38,500 miles away at around 9 am US Eastern time (about 10 pm in Singapore), and shows the Western Hemisphere half-lit, with one of the probe’s solar panels in the corner. The camera is the Visible and Infrared Observation System, provided by Northern Arizona University.",
+   "p2": "Why look back: three infrared frames were taken too, each shown in a different colour scale (grey; red-orange-yellow-blue-purple; yellow-green-blue), each with the solar panel in the foreground. Once at Mars the pair will measure how the solar wind, a stream of particles moving at about a million miles per hour, strips away the planet’s atmosphere.",
+   "deep": [
+    [
+     "Photographed from Earth, twice",
+     "A commercial Vantor WorldView Legion satellite photographed the first probe on 7 November between 4:41 and 4:44 am Eastern from 3,380 to 3,480 miles away, and the second on 9 November between 5:42 and 5:45 am from 2,910 to 3,640 miles away. A satellite in orbit taking pictures of a spacecraft leaving: that is a first for most of us."
+    ],
+    [
+     "And from a back garden",
+     "Christophe Mandy, Rocket Lab’s chief engineer, photographed both spacecraft crossing the sky from the Los Angeles area with 5-second exposures; in his composite the first probe is coloured blue and the second gold."
+    ],
+    [
+     "Who built it",
+     "The mission is led by the University of California, Berkeley’s Space Sciences Laboratory, with Rocket Lab, NASA Goddard, Embry-Riddle, Advanced Space and Blue Origin."
+    ]
+   ],
+   "rel": [
+    "dragoncam",
+    "cygnus",
+    "supernova"
+   ],
+   "src": "NASA Science, ESCAPADE blog: NASA’s ESCAPADE Captures Parting Images of Earth on Its Way to Mars, 23 Nov 2026 (Vanessa Thomas, NASA Goddard)",
+   "img": "https://assets.science.nasa.gov/content/dam/science/missions/escapade/ESCAPADE-Earth-vis-color.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+   "credit": "Photo: NASA/UC Berkeley/Northern Arizona University"
+  },
+  {
+   "id": "cygnus",
+   "dom": "space",
+   "lab": "Space · Tomorrow night",
+   "hot": 0,
+   "big": 0,
+   "art": "cygnus",
+   "cap": "11:47 pm tomorrow: a cargo ship named after Jim Lovell lifts off. A robot arm catches it",
+   "num": "11,000 lb",
+   "nums": "about 5,000 kg of science, supplies and equipment aboard the Cygnus XL spacecraft, the S.S. James ‘Jim’ A. Lovell",
+   "p1": "Northrop Grumman’s CRS-25 cargo mission to the International Space Station is due to launch no earlier than 10:47 am US Eastern time on Sunday 29 November, which is 11:47 pm on Sunday night in Singapore, on a SpaceX Falcon 9 from Space Launch Complex 40 at Cape Canaveral. The Cygnus XL is named after Jim Lovell, the Apollo 13 commander. It cannot dock by itself: on Tuesday 1 December at 2:35 am Eastern (3:35 pm Singapore time, after school) NASA astronauts Jessica Watkins and Luke Delaney will grab it with the Canadarm2 robotic arm.",
+   "p2": "Why it matters: the experiments aboard are about improving cancer and osteoarthritis drug delivery, predicting cancer spread, treating muscle loss, improving radiation sensing and growing food on long missions. The ship stays until May 2027, then leaves full of rubbish and burns up on re-entry.",
+   "deep": [
+    [
+     "A busy fortnight in orbit",
+     "A Russian Progress 97 freighter launched from Baikonur at 5:17 am Eastern on Tuesday 24 November carrying about three tons of food, fuel and supplies, and docked to the Rassvet module at 7:08 am Eastern on Thursday 26 November (8:08 pm Singapore time), which was Thanksgiving Day in the US. NASA’s station blog says the crew is now Expedition 75."
+    ],
+    [
+     "Also this week: a 27-year-old satellite signs off",
+     "NASA’s Terra satellite, launched in December 1999 and designed to last six years, stops collecting science data on Tuesday 1 December. The team will use its remaining fuel to lower its orbit, then switch everything off in January 2027. Its data stays free for anyone to use."
+    ],
+    [
+     "And next week: a new telescope’s first pictures",
+     "NASA’s Roman Space Telescope, launched on 30 August on a Falcon Heavy and now heading to the Sun-Earth Lagrange point L2, releases its first images in a live broadcast at 3:30 pm Eastern on Monday 7 December, which is 4:30 am on Tuesday 8 December in Singapore. NASA says the public can “adopt” a pixel of the first images and receive a digital trading card."
+    ]
+   ],
+   "rel": [
+    "dragoncam",
+    "farewell",
+    "laserstation"
+   ],
+   "src": "NASA media advisory M26-089, NASA Sets Coverage for Northrop Grumman CRS-25 Launch, 18 Nov 2026 · NASA space station blog, 24–26 Nov 2026 · NASA Science, NASA’s Terra Mission to End, 17 Nov 2026 · NASA media advisory M26-088, 17 Nov 2026",
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20260411-ph-nrg01-0009large.jpg",
+   "credit": "Photo: Northrop Grumman (the CRS-24 launch, 11 April 2026)"
+  },
+  {
+   "id": "supernova",
+   "dom": "space",
+   "lab": "Space · Exploding star",
+   "hot": 0,
+   "big": 0,
+   "art": "supernova",
+   "cap": "A star blew up 50 million light-years away. Everyone wants a telescope on it",
+   "num": "1.44 suns",
+   "nums": "the mass a white dwarf must reach before it reignites and destroys itself in a type Ia supernova",
+   "p1": "Supernova SN 2026ahvu was spotted on 2 November in the galaxy NGC 1433, perhaps 50 million light-years away or less, and classified within a day as a type Ia: a white dwarf, the dead core of a star, that pulled in enough mass from a companion to pass about 1.44 times the Sun’s mass and detonate. Science News reported on 25 November that astronomers everywhere are pointing instruments at it; Gemini South in Chile imaged it on 9 November, where it shows as a bright blue point beside the galaxy.",
+   "p2": "Why the rush: supernovae this close are rare, and nobody is sure what sets a type Ia off. Preliminary findings posted on 6 November suggest the white dwarf was less than 100 million years old, young for this kind of explosion.",
+   "deep": [
+    [
+     "The open question",
+     "Astronomers do not yet know whether the companion that fed the white dwarf was a second white dwarf or a still-burning star. Radio telescopes are being lined up to look for the signs; Yvette Cendes of the University of Oregon is coordinating that effort. Her words: “They happen so rarely at this distance that it could hopefully help us figure out why this white dwarf exploded.”"
+    ],
+    [
+     "In their words",
+     "Sumit Sarbadhicary, an astrophysicist at Johns Hopkins University: “I think almost everyone in the world is trying to trigger a telescope and look at this.” He calls these explosions “enduring mysteries for us for decades.”"
+    ],
+    [
+     "How far is 50 million light-years?",
+     "Light from this explosion set out about 50 million years ago and is only now reaching Earth. Compare Voyager 1, which after 49 years of flying has just passed one light-day from Earth. The supernova is roughly 18 billion times farther away."
+    ]
+   ],
+   "rel": [
+    "farewell",
+    "zeta",
+    "twoclocks"
+   ],
+   "src": "Science News, A cosmically close supernova may spill the stellar explosion’s secrets, 25 Nov 2026 (Meghan Bartels)",
+   "img": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/112326_MB_supernova_main.jpg",
+   "credit": "Image: International Gemini Observatory/NOIRLab/NSF/AURA, via Science News"
+  },
+  {
+   "id": "newland",
+   "dom": "earth",
+   "lab": "Earth · New land",
+   "hot": 0,
+   "big": 0,
+   "art": "newland",
+   "cap": "An island grew by 90 football fields in two weeks. Radar saw it through the clouds",
+   "num": "+50 hectares",
+   "nums": "about 125 acres of new beach added to Iwo Jima by an undersea eruption, making the island about 1.7 percent bigger",
+   "p1": "On Iwo Jima, seismic sensors recorded a sharp rise in activity on 27 October 2026; on 28 October NASA’s new NISAR radar satellite saw a large disturbance in the water off the south-east coast despite heavy cloud, and on 16 November Japan’s Coast Guard reported that new land had formed. Landsat 9 took the before picture on 26 October and the after picture on 11 November: a new triangular piece of land joined to the beach, a faint plume and rafts of floating pumice.",
+   "p2": "Why it may not last: Daniel Slayback of NASA Goddard says “I imagine we’ll see this new land wash away within a few months,” adding “we’ll have to wait and see.” An eruption in 2023 built land in the same area that eroded within a few weeks; another erupted off the west coast in August 2025.",
+   "deep": [
+    [
+     "Radar versus camera",
+     "Landsat’s camera needs daylight and clear sky. NISAR sends out radar pulses and reads the echoes, so it works through cloud and at night. That is how the eruption was spotted the day after the quakes began, weeks before anyone could photograph the new beach."
+    ],
+    [
+     "The same beach as 1945",
+     "The new land adjoins the south-east beach where US troops landed on 19 February 1945. The island has done this before: the 2023 eruption off the same coast built new land that was gone within a few weeks."
+    ],
+    [
+     "Where to look in the image",
+     "In the 11 November Landsat image an infrared signature is marked near the vent: the heat of fresh volcanic material showing up in wavelengths your eyes cannot see. The pale streaks are pumice, rock so full of gas bubbles that it floats."
+    ]
+   ],
+   "rel": [
+    "laserstation",
+    "nmrs",
+    "cygnus"
+   ],
+   "src": "NASA Earth Observatory, Eruption Extends Iwo Jima’s Beach, Image of the Day 24 Nov 2026 (images Michala Garrison, story Adam Voiland)",
+   "img": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima's-beach/iwojima_oli2_20261111_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+   "credit": "Photo: NASA Earth Observatory / Michala Garrison, Landsat 9 data from USGS"
+  },
+  {
+   "id": "laserstation",
+   "dom": "earth",
+   "lab": "Earth · Space laser",
+   "hot": 0,
+   "big": 0,
+   "art": "laserstation",
+   "cap": "NASA’s new laser fires thousands of times a second at satellites, from the Arctic",
+   "num": "1,000s / s",
+   "nums": "pulses per second from the new laser ranging station at Ny-Ålesund, Svalbard, up from tens per second in the older systems",
+   "p1": "On 12 October NASA’s next-generation satellite laser ranging system began work at the Ny-Ålesund Geodetic Observatory on Svalbard, Norway, run by the Norwegian Mapping Authority. It is the first of NASA’s new-generation stations in operation and the northernmost laser ranging facility on Earth. The idea is simple: fire a laser pulse at a satellite fitted with mirrors, time the echo, and you know its distance. NASA photographed the beam firing under the aurora on 7 October.",
+   "p2": "Why it matters to your phone: laser ranging pins down the “terrestrial reference frame”, the coordinate system behind GPS, sea-level and ice-mass tracking and plate motion. Stephen Merkowitz, who runs NASA’s Space Geodesy Project: “If you want to know where your satellite observation is on a map, you need to have it in the proper reference frame.”",
+   "deep": [
+    [
+     "Counting single photons",
+     "The new sensors can register a single photon, so far less light needs to bounce back from the satellite. With pulses coming thousands of times a second instead of tens, the station catches more satellites, more accurately."
+    ],
+    [
+     "Why so far north",
+     "Polar-orbiting satellites pass over the poles every lap. From NASA Goddard in Maryland a station catches a given one about two or three times a day; from Ny-Ålesund, almost every orbit. The site is next to a bird sanctuary, so during the summer breeding season the station is run remotely."
+    ],
+    [
+     "Sixty years of lasers",
+     "Satellite laser ranging began more than 60 years ago at Goddard and is now done at more than 40 stations worldwide. NASA is building two more of the new systems to replace the old ones at Goddard and at the McDonald Geodetic Observatory in Texas. Merkowitz: “We wanted newer systems that could track more objects, and track them more accurately and precisely.”"
+    ]
+   ],
+   "rel": [
+    "newland",
+    "twoclocks",
+    "cygnus"
+   ],
+   "src": "NASA Earth Observatory, Laser Focus at the Top of the World, 23 Nov 2026 (Lindsey Doermann); laser photo by Julie Horvath (KBR)",
+   "img": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+   "credit": "Image: NASA Earth Observatory / Lauren Dauphin, Landsat 9, 30 July 2026"
+  },
+  {
+   "id": "zeta",
+   "dom": "numbers",
+   "lab": "Numbers · Riemann",
+   "hot": 1,
+   "big": 0,
+   "art": "zeta",
+   "cap": "Maths’ most famous open problem, posed in 1859, may have fallen. The proof: 250,000 pages",
+   "num": "250,000",
+   "nums": "pages in the proof of the Riemann hypothesis posted on 20 November and checked by computer the next day",
+   "p1": "The Riemann hypothesis, posed in 1859, says where the “zeros” of a certain function lie, and with them the hidden pattern in the prime numbers. On 20 November the mathematician Levent Alpöge, who works at Anthropic, posted a proof he says he built over six weeks working back and forth with Anthropic’s AI, Claude. Independent mathematicians confirmed the result the next day, according to a joint statement from the Lean Focused Research Organization and the Mathlib Initiative: the proof was checked with Lean, software that turns mathematical arguments into code that a computer can verify line by line.",
+   "p2": "Not everyone agrees. The Association for Human Mathematics said on 20 November that it disputes the proof’s validity and says no human can claim responsibility for it, arguing that no mathematician can “confirm with full certainty that the proof is correct.” Mathematicians are still translating the 250,000 pages into a form humans can follow.",
+   "deep": [
+    [
+     "In their words",
+     "Ken Ono, a mathematician at Axiom Math and the University of Virginia: “As a mathematical landmark, it really doesn’t get bigger than this.” Bryna Kra of Northwestern University: “It’s an historic achievement,” while stressing that this was not AI alone: Alpöge is an experienced mathematician who guided the process."
+    ],
+    [
+     "What was checked",
+     "Claude verified its own steps in Lean and had access to Mathlib, a library of already-proven results. The exact version of Claude used has not been disclosed. Alpöge also claims to have proven the generalized Riemann hypothesis, a broader form of the conjecture."
+    ],
+    [
+     "Will it spread?",
+     "Gary Marcus, a cognitive scientist at New York University, doubts that AI’s skill at maths will carry over to open-ended fields such as biology, business or robotics, calling it “not at all obvious.” A question you can test on yourself: does help with one hard problem make you better at the next one, or just faster at this one?"
+    ]
+   ],
+   "rel": [
+    "ai17",
+    "supernova",
+    "twoclocks"
+   ],
+   "src": "Science News, The Riemann hypothesis appears to be solved, with AI’s help, 23 Nov 2026 (Emily Conover and Kathryn Hulick)"
+  },
+  {
+   "id": "eagle",
+   "dom": "life",
+   "lab": "Life · Hunters",
+   "hot": 0,
+   "big": 0,
+   "art": "eagle",
+   "cap": "A 5 kg eagle can kill a 25 kg baboon. The proof: skulls punctured through the eye sockets",
+   "num": "22–26 kg",
+   "nums": "the estimated weight of the adult male baboons killed on the Ennedi Plateau in Chad, roughly twice the largest primate known to have been raptor prey before",
+   "p1": "Researchers examining the remains of adult male olive baboons from the Ennedi Plateau in north-eastern Chad found three skulls with clear punctures through the eye sockets and two skeletons with gashes across the shoulder bones. The most likely hunter, they report in the American Journal of Biological Anthropology on 18 November, is Verreaux’s eagle, a bird of about 5 kg. The baboons’ weights, worked out from the heads of their thigh bones, were about 22 to 26 kg.",
+   "p2": "Why it matters for us: the authors suggest that attack from the air may have pushed our ancient relatives towards tighter groups and the shouted alarm calls that came before language. Australopithecus, around 4 to 2 million years ago, was about baboon-sized, and the 2.8-million-year-old Taung child skull has puncture marks that some argue came from a raptor.",
+   "deep": [
+    [
+     "How a small bird kills a big animal",
+     "Nobody saw an attack. The pattern of damage, talons through the eyes and across the shoulders, matches a strike from above. Cat Hobaiter, a primatologist at the University of St Andrews: “It’s pretty brutal, but it’s pretty quick.”"
+    ],
+    [
+     "What is not certain",
+     "Punctures could have other causes, and the human-ancestor link is a suggestion, not a finding. Scott McGraw, an evolutionary biologist at Ohio State University who was not involved: “I found the evidence pretty compelling.”"
+    ],
+    [
+     "A number to hold onto",
+     "Five kilograms is about the weight of a house cat. The baboons it killed weighed four to five times as much as the bird."
+    ]
+   ],
+   "rel": [
+    "nmrs",
+    "newland",
+    "fallrhythm"
+   ],
+   "src": "Science News, Eagles may prey on adult baboons, hinting at a danger our ancestors faced, 24 Nov 2026 (Jay Bennett)"
+  },
+  {
+   "id": "nmrs",
+   "dom": "sg",
+   "lab": "Singapore · St John’s Island",
+   "hot": 0,
+   "big": 0,
+   "art": "plankton",
+   "cap": "Singapore’s island marine lab gets a new name, a new ship and a plankton camera",
+   "num": "20+",
+   "nums": "species new to science found in Singapore’s waters by the station’s scientists in the past five years, including a box jellyfish and a sea anemone",
+   "p1": "On 25 November President Tharman Shanmugaratnam opened Marine Science Week at St John’s Island, where the St John’s Island National Marine Laboratory, set up in 2016, was renamed the National Marine Research Station. Hosted by NUS and funded by the National Research Foundation, it will lead a new network, the Southeast Asia Marine Research Stations, with more than 10 core member institutions in Singapore, Indonesia, Malaysia, the Philippines and Thailand. A new research vessel will replace the RV Galaxea, which has carried fieldwork for 18 years.",
+   "p2": "The kit: two new imaging instruments, the Imaging FlowCytobot and the FlowCam Macro, photograph plankton as water streams past, so scientists can count and identify what is drifting in the Strait without a microscope slide. In five years the station’s scientists have found more than 20 species new to science in local waters, among them the sea anemone Macrodactyla fautinae and the box jellyfish Chironex blakangmati.",
+   "deep": [
+    [
+     "Why a network",
+     "Dr Jani Tanzil, the station’s director: “Our oceans are seamlessly interconnected and marine currents and ecosystems do not stop at national borders.” The network’s working groups cover five areas: linking science to policy, sharing equipment, regional visibility and funding, training and researcher exchange, and sharing marine data."
+    ],
+    [
+     "In the President’s words",
+     "“Climate change, the loss of biodiversity and the health of our oceans are not separate problems, but deeply connected.” Marine Science Week runs from 25 November to 2 December 2026 and marks ten years of the island laboratory."
+    ],
+    [
+     "First in the region",
+     "NUS calls the Southeast Asia Marine Research Stations network the first of its kind in the region. The station is funded by the National Research Foundation under the RIE2030 plan, and the new instruments and vessel are part of its expanded role."
+    ]
+   ],
+   "rel": [
+    "newland",
+    "eagle",
+    "fuselage"
+   ],
+   "src": "NUS News, National Marine Research Station launch and SEAMaRS network, 25 Nov 2026",
+   "img": "https://content.presspage.com/uploads/2580/232c4b33-b870-4ff7-80f7-c4f987bf9768/1920_croppedvin30206e.jpg?10000",
+   "credit": "Photo: NUS News (launch of the National Marine Research Station, 25 Nov 2026)"
+  },
+  {
+   "id": "fuselage",
+   "dom": "matter",
+   "lab": "India · Cabin noise",
+   "hot": 0,
+   "big": 0,
+   "art": "fuselage",
+   "cap": "Why does a plane cabin hum? IIT Kanpur is building a fuselage that never flies, to shake",
+   "num": "6 months",
+   "nums": "the length of Phase 1 of the IIT Kanpur and Rolls-Royce project on aircraft cabin noise, launched on 25 November",
+   "p1": "Engine noise reaches you in a plane two ways: through the air, and through the metal. The second kind, called structure-borne noise, is engine vibration travelling along the airframe into the cabin walls and floor. On 25 November IIT Kanpur and Rolls-Royce launched a research project on exactly that. At its heart will be an experimental aircraft fuselage model, designed as an integrated system of systems to imitate an aircraft in flight, with a mechanical vibration source standing in for the engine and an array of acoustic and vibration sensors to record how the shaking spreads and what it sounds like inside.",
+   "p2": "Why a model: Rolls-Royce has a numerical method that predicts cabin noise on a computer. The IIT Kanpur rig exists to check it against reality. Phase 1 runs six months, with later phases possible; it follows an agreement the two signed earlier in 2026 covering research, joint projects, internships and skills.",
+   "deep": [
+    [
+     "In their words",
+     "Prof. Manindra Agrawal, Director of IIT Kanpur, said the project “offers an opportunity to investigate an important aspect of aircraft cabin comfort.” Sashi Mukundan, Executive Vice President of Rolls-Royce India, said the company is “proud to be advancing internships and knowledge-sharing initiatives.”"
+    ],
+    [
+     "Who was there",
+     "Prof. Abhay Karandikar, a member of NITI Aayog, and Andy Rix, Associate Fellow in Rotor Dynamics at Rolls-Royce, joined the launch with Raghavendra Saroor, Programme Manager for Future Defence Programmes at Rolls-Royce. The release points to the Rolls-Royce Trent XWB as an example of low-noise engine technology."
+    ],
+    [
+     "Something you can feel",
+     "Next time you fly, rest your palm flat on the window frame, then on the seat arm, then on the floor through your shoe. The hum you feel is structure-borne noise taking different routes. The IIT Kanpur rig measures those routes with sensors instead of palms."
+    ]
+   ],
+   "rel": [
+    "fallrhythm",
+    "exo",
+    "nmrs"
+   ],
+   "src": "IIT Kanpur, Information and Media Outreach Cell: Rolls-Royce and IIT Kanpur Launch Research Project to advance Aircraft Cabin Noise Reduction, Kanpur, 25 Nov 2026",
+   "img": "https://iitk.ac.in/data/media/press_release/Rolls-Royce-and-%20IIT-Kanpur-launch-RnD-Project.jpeg",
+   "credit": "Photo: IIT Kanpur"
+  },
+  {
+   "id": "twoclocks",
+   "dom": "matter",
+   "lab": "Physics · Relativity",
+   "hot": 0,
+   "big": 0,
+   "art": "twoclocks",
+   "cap": "Your head is older than your feet. NIST proved it by lifting a clock 33 centimetres",
+   "num": "90 billionths",
+   "nums": "of a second: how much more time passes for your head than your feet over a 79-year lifetime, if you stand up a lot",
+   "p1": "In 2010 physicists at NIST, the US measurement institute, compared two aluminium-ion clocks, each good to one second in about 3.7 billion years, and raised one of them 33 centimetres, about a foot. The higher clock, feeling slightly less gravity, ran faster, exactly as Einstein’s general relativity predicts. The difference over a 79-year lifetime comes to approximately 90 billionths of a second. In another run they made the ion in one clock move at several metres per second, like a slow car, and that clock ran slow, as special relativity predicts.",
+   "p2": "Try it in your head: hold a 30 cm ruler from your chin up. That height difference is enough for a modern clock to measure. Gravity does not just pull on things; it changes how fast time passes, and the effect is there between your head and your feet right now.",
+   "deep": [
+    [
+     "Then they did it across one millimetre",
+     "In 2022 Jun Ye’s group at JILA (NIST and the University of Colorado) measured the same stretching of time across a gap of just a millimetre inside a cloud of about 100,000 ultracold strontium atoms. The shift was 0.0000000000000000001 (10 to the power −19), resolved after about 30 minutes of averaging; the atoms ticked in unison for 37 seconds, a record, and the comparison was 50 times better than any before it. Ye won the Wolf Prize in Physics in October 2026."
+    ],
+    [
+     "This week: Einstein tested 2,450 m under the sea",
+     "Physics World reported on 27 November that the KM3NeT collaboration’s ORCA detector, about 2,450 m deep and about 40 km off Toulon, France, found no violation of Lorentz invariance in 18 months of data from its first six detection units (108 are planned). The rule being tested: physics should work the same for anyone moving at a steady speed, wherever they are. Those 18 months were on par with 12 years of data from Japan’s Super-Kamiokande."
+    ],
+    [
+     "Why clocks are the test",
+     "A clock is the only instrument that measures time itself, so any theory about time has to show up in clocks. The aluminium ion in NIST’s clock vibrates over a million billion times a second; that is the tick."
+    ]
+   ],
+   "rel": [
+    "laserstation",
+    "fallrhythm",
+    "supernova"
+   ],
+   "src": "NIST, NIST Clock Experiment Demonstrates That Your Head is Older Than Your Feet, 28 Sep 2010 · NIST, JILA Atomic Clocks Measure Einstein’s General Relativity at Millimeter Scale, 16 Feb 2022 · Physics World, Underwater neutrino detector sets new limits on Einstein’s special relativity, 27 Nov 2026 (Isabelle Dumé)"
+  },
+  {
+   "id": "fallrhythm",
+   "dom": "matter",
+   "lab": "Physics · Falling",
+   "hot": 1,
+   "big": 0,
+   "art": "fallrhythm",
+   "cap": "Tie clips to a string at 10, 40, 90, 160 and 250 cm. Drop it. They land in a perfect beat",
+   "num": "1, 4, 9, 16, 25",
+   "nums": "the spacings, in units of 10 cm, that make falling weights land at equal time intervals: the square numbers",
+   "p1": "The Exploratorium’s Falling Rhythm: take a 3 m cord and tie binder clips (or 15 g fishing weights) at 10, 40, 90, 160 and 250 cm from the bottom end. Hold it by the top mark with the bottom just touching a baking tray or board set at 45 degrees to make the clicks loud, and let go. You hear an even tick-tick-tick-tick-tick. Now make a second cord with clips every 50 cm, at 50, 100, 150, 200 and 250 cm, and drop that. The beat speeds up.",
+   "p2": "Why: gravity accelerates each weight, so the distance it falls grows with the square of the time. For equal time gaps the distances must go 1, 4, 9, 16, 25, which is 10, 40, 90, 160, 250 cm. The gaps between those are 30, 50, 70, 90 cm: the odd numbers. Add consecutive odd numbers to 1 and you get the squares.",
+   "deep": [
+    [
+     "Do the sum",
+     "Fall time from height d is √(2d ÷ g). For 10 cm with g = 9.8 m/s² that is √(0.2 ÷ 9.8) = 0.14 s; for 40 cm it is 0.29 s; for 250 cm, 0.71 s. Each clip lands about 0.14 s after the one before. That is the beat you hear."
+    ],
+    [
+     "Measure g with your phone",
+     "The Exploratorium’s Falling for Gravity snack: tape a 2 m tape measure to a wall with zero at the top, drop a small torch beside it onto a towel and film at 30 frames per second, so each frame is about 0.033 s. Step through the frames, note the height in each, and work out the speed between frames. In the page’s example the light falls from 0.40 m to 0.51 m between 0.297 s and 0.330 s: 0.11 m in 0.033 s is 3.33 m/s, and 3.33 m/s after 0.33 s gives an acceleration of 10 m/s². The accepted value is about 9.8 m/s²."
+    ],
+    [
+     "Where to drop it",
+     "Three metres is more than a room. Stand on a chair, or use a stairwell and drop onto a tray at the bottom. Plot distance against time for the torch video and you get a curve, not a straight line: d = ½gt²."
+    ]
+   ],
+   "rel": [
+    "twoclocks",
+    "spaghetti",
+    "exo"
+   ],
+   "src": "Exploratorium Science Snacks, Falling Rhythm · Exploratorium Science Snacks, Falling for Gravity"
+  },
+  {
+   "id": "spaghetti",
+   "dom": "try",
+   "lab": "Try it · 10 min",
+   "hot": 0,
+   "big": 0,
+   "art": "spaghetti",
+   "cap": "Spaghetti and a few mini marshmallows show how your phone knows which way is up",
+   "num": "500 µm",
+   "nums": "half a millimetre: roughly the size of the accelerometer chip inside a phone, which works on the same idea as a marshmallow on a noodle",
+   "p1": "The Exploratorium’s Spaghetti Accelerometer. You need three strands of uncooked spaghetti (plus spares), some mini marshmallows and a small block about 4 × 4 × 5 cm with three narrow holes, one in the top centre and two in different sides at different heights. Push a mini marshmallow onto the end of each strand so it droops a little, then plant the strands in the holes. Now slide the block along the table in the direction one strand points, move it straight up and down, and tilt it so one strand points up.",
+   "p2": "What you see: when the block starts moving the marshmallows lag behind and seem to swing backwards; when it stops they keep going and lurch forwards. That is inertia: things keep doing what they were doing until a force acts. The electronic accelerometer in your phone is about 500 micrometres across, and it senses orientation and motion in the same way, with a tiny mass that lags when the phone moves.",
+   "deep": [
+    [
+     "Make it a measurement",
+     "Film the block in slow motion on your phone and watch which way the marshmallows move at the start and end of a push. Then open a free sensor app that shows the phone’s own accelerometer trace and give the phone the same push. The spikes line up with the marshmallow lurches."
+    ],
+    [
+     "Why the holes are at different heights",
+     "Three strands pointing in three directions is three axes, the same reason a phone chip measures x, y and z. A strand pointing up droops when you tilt the block, which is how the phone knows to rotate its screen."
+    ],
+    [
+     "Spares",
+     "Spaghetti snaps. Keep a few strands ready, and use the thinnest marshmallows you can find so the droop stays small."
+    ]
+   ],
+   "rel": [
+    "fallrhythm",
+    "exo",
+    "ledglasses"
+   ],
+   "src": "Exploratorium Science Snacks, Spaghetti Accelerometer"
+  },
+  {
+   "id": "ledglasses",
+   "dom": "gadgets",
+   "lab": "Gadgets · The rules",
+   "hot": 0,
+   "big": 0,
+   "art": "ledglasses",
+   "cap": "Cover the light on Meta’s camera glasses and the camera shuts off. Europe wants more",
+   "num": "84%",
+   "nums": "Meta’s share of global smart-glasses shipments, according to IEEE Spectrum, which is why regulators in Europe are looking hard at its Ray-Ban Meta glasses",
+   "p1": "Ray-Ban Meta (Gen 2) glasses carry a 12-megapixel ultra-wide camera in one temple, five microphones (two in each arm and one by the nose pad), two open-ear speakers, 32 GB of storage and a battery Meta rates at up to 8 hours of typical use, with 48 more hours from the case and a 50 percent charge in 20 minutes. They record 3K video at 30 frames per second, 1080p at 60 and 720p at 120, and weigh 51 g in the standard frame. A small LED on the frame lights up when the camera is on, and IEEE Spectrum reported on 25 November that Meta’s software now disables the camera if that light is blocked or modified.",
+   "p2": "Why the rules matter: on 19 November the Dutch Data Protection Authority advised consumers not to buy smart glasses at all; Norway is planning a temporary ban in public places such as parks, beaches, museums and malls; and in Germany the group HateAid has filed a criminal complaint seeking a sales ban. Under EU data law, purely personal use is exempt, but post a clip publicly and the wearer becomes a “data controller” with legal duties.",
+   "deep": [
+    [
+     "What reviewers found wrong",
+     "Tom’s Guide’s Mike Prospero, reviewing the Gen 2 in October 2025, found the camera “did have a tendency to wash out colors a bit”, that “there was no way that the speakers could compete against the noise of an approaching New York City subway”, that the glasses lack turn-by-turn directions, and that “Meta AI will use conversation history to deliver targeted ads”. His verdict still called them the best available, because “there’s no real competition at the moment.”"
+    ],
+    [
+     "Designing around the law",
+     "Europe’s data regulators have floated brighter flashing lights that stop recording when covered, beeps while recording, a Bluetooth beacon that warns nearby phones, limits on continuous recording and live-streaming, and blurring faces on the device itself. The trade-offs IEEE Spectrum lists: bigger frames look worse, and a chip powerful enough to blur faces locally runs hot."
+    ],
+    [
+     "The camera-free answer",
+     "Even Realities, a China-based maker named in the same report, sells glasses with no camera at all: a green micro-LED display of 640 × 350 pixels projected through the lens, 1,200 nits bright, letting 98 percent of outside light through, run from a 0.744 Wh battery that lasts about two days. No camera means no light to cover and no data-controller question."
+    ]
+   ],
+   "rel": [
+    "exo",
+    "spaghetti",
+    "ai17"
+   ],
+   "src": "IEEE Spectrum, Europe Takes a Hard Look at Smart Glasses, 25 Nov 2026 (Stephen Cousins) · Meta, Ray-Ban Meta (Gen 2) specifications · Tom’s Guide, Ray-Ban Meta (gen 2) review, 23 Oct 2025 (Mike Prospero) · Even Realities G2 spec sheet"
+  },
+  {
+   "id": "exo",
+   "dom": "gadgets",
+   "lab": "Gadgets · TIME 2026",
+   "hot": 0,
+   "big": 0,
+   "art": "exo",
+   "cap": "A 2.5 kg robot worn on the hips, a motor per leg, guessing your next step in 0.31 s",
+   "num": "22 N·m × 2",
+   "nums": "peak torque from the Hypershell X Ultra S’s two hip motors, up to 1,000 W together; what the maker calls an equivalent weight offset of 39 kg",
+   "p1": "TIME’s Best Inventions of 2026 includes the Hypershell X Ultra S, an exoskeleton that is really just a belt with two motors. Titanium-alloy hip levers and tubes sit over your hips, carbon-fibre levers run down the outside of each thigh to a strap, and a nylon shell covers the electronics. The whole thing weighs about 2.5 kg with battery, 1.7 kg without; it ships with two 72 Wh batteries. When you step, a multi-sensor pack reads your legs and a learned model the company calls HyperIntuition predicts what your legs will do next, then adds up to 22 N·m of torque at each hip within 0.31 seconds, which Hypershell says is 64.5 percent faster than the previous generation.",
+   "p2": "The numbers on the box: up to 30 km of walking on a charge in Eco mode, 13.8 km in Mountain mode, 35 km of cycling; assistance up to 25 km/h; twelve modes from Up Stairs to Dune and Snow; IP54 against dust and splashes; rated from −20 °C to 60 °C. Because it pushes only at the hip, it helps you swing your legs but does nothing for your knees.",
+   "deep": [
+    [
+     "What the reviewer found wrong",
+     "Tom’s Guide’s Richard Priday tested the previous model, the X Ultra, in September 2025 (the Ultra S itself has not yet had a hands-on review there). It got him up Berlin’s Devil’s Hill, but: “I have my reservations about the X Ultra’s controls”, since “there’s a single button on the exoskeleton itself”; it is “not enough to make you feel capable of walking straight up a wall and onto the ceiling”; and “you do require a reasonable level of mobility to begin with.” His bigger doubt: “I don’t think walking exoskeletons are going to become a commonplace device.”"
+    ],
+    [
+     "And the earlier one",
+     "TechRadar’s Paul Hatton, on the original Hypershell X: “There’s no getting around how silly it looks,” and when he stopped pedalling a bicycle “the exoskeleton wasn’t quick to release”, so the arms kept “trying to force my legs to move for a second or two.”"
+    ],
+    [
+     "The engineering trade",
+     "Each 72 Wh battery, about four or five phone batteries’ worth, is rated for up to 30 km of walking. Hip-only assistance keeps the weight and the price down but means the device is for people who can already walk, not a medical aid. TIME’s page compares the prediction software to the end-to-end driving systems in self-driving cars: it watches you and guesses the next move, rather than following fixed rules."
+    ]
+   ],
+   "rel": [
+    "ledglasses",
+    "fuselage",
+    "fallrhythm"
+   ],
+   "src": "TIME, Best Inventions of 2026: Hypershell X Ultra S, 15 Oct 2026 (Matthew Huff) · Hypershell, X Series specifications · Tom’s Guide, 7 Sep 2025 (Richard Priday) · TechRadar, May 2025 (Paul Hatton)"
+  },
+  {
+   "id": "ai17",
+   "dom": "usingai",
+   "lab": "Using AI · Evidence",
+   "hot": 0,
+   "big": 0,
+   "art": "ai17",
+   "cap": "The students who got their answers from AI scored 17% worse on the test",
+   "num": "–17%",
+   "nums": "on the exam, after working with a chatbot",
+   "p1": "Nearly 1,000 high-school maths students in Turkey were split three ways: problem sets with a plain ChatGPT-style bot, with a version that only gave hints, or with books and notes. While the bot was there the chatbot group looked brilliant, doing 48% better on the problems. Then the AI was taken away for the exam. They scored 17% below the students who never had it.",
+   "p2": "Why: the paper’s own explanation is that students ‘attempt to use GPT-4 as a crutch’ during the problem sessions, so they never build the skill themselves.",
+   "deep": [
+    [
+     "The hint-only version was different",
+     "Students who used the tutor that refused to give answers did 127% better in the sessions and then matched the book group on the exam. Same technology, different design, different result."
+    ],
+    [
+     "What the researchers concluded",
+     "The paper’s worry is that students use a plain chatbot ‘as a crutch’. The hint-only tutor, designed to guide students instead of directly giving answers, avoided the damage."
+    ],
+    [
+     "Try it on yourself",
+     "Next hard problem, ask only for a hint, then close the chat and finish alone. See whether you still remember it a week later."
+    ]
+   ],
+   "rel": [
+    "zeta",
+    "ledglasses",
+    "exo"
+   ],
+   "src": "PNAS, 25 Jun 2025, Bastani et al.: Generative AI without guardrails can harm learning (doi 10.1073/pnas.2422633122)"
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-11-28",
  "tiles": [
   {
    "id": "after",
@@ -231,7 +231,7 @@
    "lab": "Using AI · Evidence",
    "src": "PNAS, Bastani et al. 2025 · Wharton",
    "first": "2026-10-25",
-   "last": "2026-11-18",
+   "last": "2026-11-28",
    "editions": [
     "02b",
     "05",
@@ -242,7 +242,8 @@
     "17",
     "20",
     "23",
-    "26"
+    "26",
+    "29"
    ]
   },
   {
@@ -3930,6 +3931,186 @@
    "last": "2026-11-21",
    "editions": [
     "28"
+   ]
+  },
+  {
+   "id": "dragoncam",
+   "cap": "Seven cameras just got screwed onto the drone that will fly on Titan. One is a microscope",
+   "lane": "space",
+   "lab": "Space · Titan",
+   "src": "NASA Science, NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes, 24 Nov 2026 (Erin Morton)",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "farewell",
+   "cap": "A probe that will never return took a last photo of home, its own solar panel in shot",
+   "lane": "space",
+   "lab": "Space · Goodbye, Earth",
+   "src": "NASA Science, ESCAPADE blog: NASA’s ESCAPADE Captures Parting Images of Earth on Its Way to Mars, 23 Nov 2026 (Vanessa Thomas, NASA Goddard)",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "cygnus",
+   "cap": "11:47 pm tomorrow: a cargo ship named after Jim Lovell lifts off. A robot arm catches it",
+   "lane": "space",
+   "lab": "Space · Tomorrow night",
+   "src": "NASA media advisory M26-089, NASA Sets Coverage for Northrop Grumman CRS-25 Launch, 18 Nov 2026 · NASA space station blog, 24–26 Nov 2026 · NASA Science, NASA’s Terra Mission to End, 17 Nov 2026 · NASA media advisory M26-088, 17 Nov 2026",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "supernova",
+   "cap": "A star blew up 50 million light-years away. Everyone wants a telescope on it",
+   "lane": "space",
+   "lab": "Space · Exploding star",
+   "src": "Science News, A cosmically close supernova may spill the stellar explosion’s secrets, 25 Nov 2026 (Meghan Bartels)",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "newland",
+   "cap": "An island grew by 90 football fields in two weeks. Radar saw it through the clouds",
+   "lane": "earth",
+   "lab": "Earth · New land",
+   "src": "NASA Earth Observatory, Eruption Extends Iwo Jima’s Beach, Image of the Day 24 Nov 2026 (images Michala Garrison, story Adam Voiland)",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "laserstation",
+   "cap": "NASA’s new laser fires thousands of times a second at satellites, from the Arctic",
+   "lane": "earth",
+   "lab": "Earth · Space laser",
+   "src": "NASA Earth Observatory, Laser Focus at the Top of the World, 23 Nov 2026 (Lindsey Doermann); laser photo by Julie Horvath (KBR)",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "zeta",
+   "cap": "Maths’ most famous open problem, posed in 1859, may have fallen. The proof: 250,000 pages",
+   "lane": "numbers",
+   "lab": "Numbers · Riemann",
+   "src": "Science News, The Riemann hypothesis appears to be solved, with AI’s help, 23 Nov 2026 (Emily Conover and Kathryn Hulick)",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "eagle",
+   "cap": "A 5 kg eagle can kill a 25 kg baboon. The proof: skulls punctured through the eye sockets",
+   "lane": "life",
+   "lab": "Life · Hunters",
+   "src": "Science News, Eagles may prey on adult baboons, hinting at a danger our ancestors faced, 24 Nov 2026 (Jay Bennett)",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "nmrs",
+   "cap": "Singapore’s island marine lab gets a new name, a new ship and a plankton camera",
+   "lane": "sg",
+   "lab": "Singapore · St John’s Island",
+   "src": "NUS News, National Marine Research Station launch and SEAMaRS network, 25 Nov 2026",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "fuselage",
+   "cap": "Why does a plane cabin hum? IIT Kanpur is building a fuselage that never flies, to shake",
+   "lane": "matter",
+   "lab": "India · Cabin noise",
+   "src": "IIT Kanpur, Information and Media Outreach Cell: Rolls-Royce and IIT Kanpur Launch Research Project to advance Aircraft Cabin Noise Reduction, Kanpur, 25 Nov 2026",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "twoclocks",
+   "cap": "Your head is older than your feet. NIST proved it by lifting a clock 33 centimetres",
+   "lane": "matter",
+   "lab": "Physics · Relativity",
+   "src": "NIST, NIST Clock Experiment Demonstrates That Your Head is Older Than Your Feet, 28 Sep 2010 · NIST, JILA Atomic Clocks Measure Einstein’s General Relativity at Millimeter Scale, 16 Feb 2022 · Physics World, Underwater neutrino detector sets new limits on Einstein’s special relativity, 27 Nov 2026 (Isabelle Dumé)",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "fallrhythm",
+   "cap": "Tie clips to a string at 10, 40, 90, 160 and 250 cm. Drop it. They land in a perfect beat",
+   "lane": "matter",
+   "lab": "Physics · Falling",
+   "src": "Exploratorium Science Snacks, Falling Rhythm · Exploratorium Science Snacks, Falling for Gravity",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "spaghetti",
+   "cap": "Spaghetti and a few mini marshmallows show how your phone knows which way is up",
+   "lane": "try",
+   "lab": "Try it · 10 min",
+   "src": "Exploratorium Science Snacks, Spaghetti Accelerometer",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "ledglasses",
+   "cap": "Cover the light on Meta’s camera glasses and the camera shuts off. Europe wants more",
+   "lane": "gadgets",
+   "lab": "Gadgets · The rules",
+   "src": "IEEE Spectrum, Europe Takes a Hard Look at Smart Glasses, 25 Nov 2026 (Stephen Cousins) · Meta, Ray-Ban Meta (Gen 2) specifications · Tom’s Guide, Ray-Ban Meta (gen 2) review, 23 Oct 2025 (Mike Prospero) · Even Realities G2 spec sheet",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
+   ]
+  },
+  {
+   "id": "exo",
+   "cap": "A 2.5 kg robot worn on the hips, a motor per leg, guessing your next step in 0.31 s",
+   "lane": "gadgets",
+   "lab": "Gadgets · TIME 2026",
+   "src": "TIME, Best Inventions of 2026: Hypershell X Ultra S, 15 Oct 2026 (Matthew Huff) · Hypershell, X Series specifications · Tom’s Guide, 7 Sep 2025 (Richard Priday) · TechRadar, May 2025 (Paul Hatton)",
+   "first": "2026-11-28",
+   "last": "2026-11-28",
+   "editions": [
+    "29"
    ]
   }
  ]
