@@ -1,588 +1,456 @@
 {
- "edition": 29,
- "level": "High school",
- "date": "2026-11-28",
- "dateLabel": "Sat 28 Nov 2026",
+ "edition": 30,
+ "level": "high school",
+ "date": "2026-12-26",
+ "dateLabel": "Sat 26 Dec 2026",
  "week": [
-  {
-   "d": "TUE",
-   "t": "NASA: seven science cameras are now bolted onto Dragonfly, the rotorcraft bound for Saturn’s moon Titan in July 2028",
-   "id": "dragoncam"
-  },
-  {
-   "d": "MON",
-   "t": "NASA: one of the ESCAPADE probes sent back its farewell photo of Earth, taken about 62,000 km out, three hours after its slingshot",
-   "id": "farewell"
-  },
-  {
-   "d": "MON",
-   "t": "Science News: the Riemann hypothesis, open since 1859, appears to be solved; the proof runs to 250,000 pages and a group of mathematicians disputes it",
-   "id": "zeta"
-  },
-  {
-   "d": "TUE",
-   "t": "NASA Earth Observatory: an undersea eruption added about 50 hectares to Iwo Jima; Landsat 9 shot the before and after",
-   "id": "newland"
-  },
-  {
-   "d": "WED",
-   "t": "NUS: the St John’s Island lab becomes the National Marine Research Station, with a new ship on the way and 20-plus species new to science found in local waters",
-   "id": "nmrs"
-  },
-  {
-   "d": "SUN",
-   "t": "Tomorrow 11:47 pm Singapore time: a Cygnus XL named after Jim Lovell launches to the station with about 5,000 kg of cargo; robot-arm capture Tuesday 3:35 pm",
-   "id": "cygnus"
-  }
+  "curiosity",
+  "riemann",
+  "moonfall",
+  "brick"
  ],
  "tiles": [
   {
-   "id": "dragoncam",
+   "id": "curiosity",
    "dom": "space",
-   "lab": "Space · Titan",
+   "lab": "Space · Record",
    "hot": 1,
    "big": 1,
-   "art": "dragoncam",
-   "cap": "Seven cameras just got screwed onto the drone that will fly on Titan. One is a microscope",
-   "num": "−290 °F",
-   "nums": "the air temperature on Titan (about −179 °C); each camera looks out through a window in a foam box that keeps it from freezing",
-   "p1": "NASA’s Dragonfly is a car-sized rotorcraft that will fly from place to place on Saturn’s moon Titan. On 24 November NASA said its seven science cameras, built by Malin Space Science Systems and together called DragonCam, had been installed in insulated housings and tested by mid-November. Two navigation cameras from the same company went on over the summer. A photo on NASA’s page shows technicians Chad Cook and Seth Harvey fitting the microscopic imager at the Johns Hopkins Applied Physics Laboratory on 6 November.",
-   "p2": "Why it matters: a drone on another world has to see where it is going, where it can land, and what it has picked up. These nine cameras are how it will do all three. Launch is in July 2028; arrival at Titan in late 2034.",
+   "art": "selfie",
+   "cap": "A rover built to last two years just became the longest-serving machine on another world",
+   "num": "5,112",
+   "nums": "Martian days — one more than Opportunity managed",
+   "p1": "On 23 December, Curiosity reached its 5,112th sol and passed Opportunity's record of 5,111. A sol is a Martian day: 24 hours and 39 minutes. Curiosity landed in Gale Crater in 2012 on a mission planned to run for two years. It is still sending back science.",
+   "p2": "It marked the moment by taking its first selfie in five years.",
    "deep": [
     [
-     "What each camera does",
-     "The forward wide-angle camera has a 90-degree field of view; a medium-angle camera overlaps it at higher resolution, so together they give a stereo view, the way your two eyes do. Two side-mounted wide-angle cameras build panoramas. Two point straight down to judge whether a landing spot is safe."
+     "How you photograph yourself with nobody holding the camera",
+     "The camera sits on the end of the arm. On 11 December it took 57 separate images, each one needing the arm moved to a new position, and on 17 December a different camera, up on the rover's mast, took a second set to fill in the scenery at the top of the frame. The pictures are stitched together on Earth. The arm appears in none of them, because the arm is what is holding the camera."
     ],
     [
-     "The microscope",
-     "A high-resolution microscopic imager points at the spot where the DrACO drill will take samples, to photograph sand grains a millimetre across. Carolyn Ernst, the DragonCam instrument scientist at APL: “DragonCam will give us critical context for the samples collected by DrACO.”"
+     "Why every arm movement is rationed",
+     "Joseph Carsten, the rover driver at JPL who planned Curiosity's first selfie back in 2012, choreographed this one to go easy on the hardware. The whole sequence used about as much of the arm's brakes as one ordinary day of science."
     ],
     [
-     "A torch for an eight-day night",
-     "An LED array built at APL spans infrared to ultraviolet. Under UV light some organic molecules fluoresce, so Dragonfly can go looking for Titan’s chemistry glowing in the dark during the moon’s night, which lasts nearly eight Earth days."
+     "Where it is standing",
+     "A valley the team nicknamed Valle Grande, with a butte called Cordillera behind it. On 26 August 2026 its long climb up Mount Sharp passed 1 km (3,281 feet) of elevation gained. The mountain rises about 5 km from the crater floor, so there is a long way to go."
     ],
     [
-     "In their words",
-     "Michael Ravine, DragonCam development manager at Malin Space Science Systems, says the cameras will be “our eyes to see and explore this whole new world.” The other instruments (DraGNS, DraGMet, DraMS and DrACO) are due to be fitted over the next several months."
+     "What the driver said",
+     "“It's a testament to all the people who built and operated Curiosity that it is still collecting valuable science data…”"
     ]
    ],
    "rel": [
-    "farewell",
-    "cygnus",
-    "spaghetti"
+    "moonfall",
+    "gagan2",
+    "roman"
    ],
-   "src": "NASA Science, NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes, 24 Nov 2026 (Erin Morton)",
-   "img": "https://assets.science.nasa.gov/content/dam/science/missions/dragonfly/WACmosiac.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-   "credit": "Image: NASA/Johns Hopkins APL/MSSS (DragonCam wide-angle test panorama)"
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg",
+   "credit": "Photo: NASA/JPL-Caltech/MSSS",
+   "src": "NASA/JPL, “NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission”, 23 Dec 2026"
   },
   {
-   "id": "farewell",
+   "id": "moonfall",
    "dom": "space",
-   "lab": "Space · Goodbye, Earth",
+   "lab": "Space · Hardware",
    "hot": 1,
-   "big": 0,
-   "art": "farewell",
-   "cap": "A probe that will never return took a last photo of home, its own solar panel in shot",
-   "num": "38,500 miles",
-   "nums": "about 62,000 km: how far one of NASA’s twin ESCAPADE probes was from Earth when it took its farewell picture, roughly three hours after closest approach",
-   "p1": "On 23 November NASA published the parting images from one of the two ESCAPADE spacecraft, which swung past Earth on 9 November and used an engine burn plus Earth’s gravity to set off on a 10-month journey to Mars. The visible-light picture was taken from about 38,500 miles away at around 9 am US Eastern time (about 10 pm in Singapore), and shows the Western Hemisphere half-lit, with one of the probe’s solar panels in the corner. The camera is the Visible and Infrared Observation System, provided by Northern Arizona University.",
-   "p2": "Why look back: three infrared frames were taken too, each shown in a different colour scale (grey; red-orange-yellow-blue-purple; yellow-green-blue), each with the solar panel in the foreground. Once at Mars the pair will measure how the solar wind, a stream of particles moving at about a million miles per hour, strips away the planet’s atmosphere.",
+   "art": "hopper",
+   "cap": "Three rocket-powered drones will hop around the Moon's south pole",
+   "num": "250 kg",
+   "nums": "each drone, fuelled, flying on six small rocket engines",
+   "p1": "MoonFall's drones are three-legged, about 2 m across and 1.2 m tall, and weigh 250 kg fuelled. The Moon has no air, so there is nothing for a propeller to push against. They fly on six small rocket engines burning hydrazine.",
+   "p2": "Three will fly. A fourth stays on Earth as a spare. They are due at the south pole in 2028.",
    "deep": [
     [
-     "Photographed from Earth, twice",
-     "A commercial Vantor WorldView Legion satellite photographed the first probe on 7 November between 4:41 and 4:44 am Eastern from 3,380 to 3,480 miles away, and the second on 9 November between 5:42 and 5:45 am from 2,910 to 3,640 miles away. A satellite in orbit taking pictures of a spacecraft leaving: that is a first for most of us."
+     "Why rockets instead of propellers",
+     "Ingenuity flew on Mars because Mars has a thin atmosphere — enough for a rotor to bite into. The Moon has none at all. The only way left to hold something up is to throw mass downwards very fast, which is what a rocket engine does."
     ],
     [
-     "And from a back garden",
-     "Christophe Mandy, Rocket Lab’s chief engineer, photographed both spacecraft crossing the sky from the Los Angeles area with 5-second exposures; in his composite the first probe is coloured blue and the second gold."
+     "The clock they are racing",
+     "Each drone is released about 35 km above the surface and makes up to four arcing hops in one lunar day, which is around 14 Earth days. It has to hop again within roughly 72 hours, because the angle of the Sun keeps changing. Total range per drone: about 5 km."
     ],
     [
-     "Who built it",
-     "The mission is led by the University of California, Berkeley’s Space Sciences Laboratory, with Rocket Lab, NASA Goddard, Embry-Riddle, Advanced Space and Blue Origin."
+     "What they carry",
+     "Lunar Dashcam is ten 24-megapixel cameras for time-lapse mapping, and for watching exactly what rocket exhaust and footpads do to lunar dust — which matters a lot if people are going to land there. CASTLE carries a seismometer built at Caltech, designed to survive the lunar night and keep working for about 18 months."
+    ],
+    [
+     "Who is building it",
+     "About 140 engineers at JPL. Ray Baker, the project manager: “Now we're entering a critical period, and we're pumped to begin cutting metal.” It launches on a New Glenn from Cape Canaveral, carried out of Earth orbit by Firefly's Elytra Dark."
     ]
    ],
    "rel": [
-    "dragoncam",
-    "cygnus",
-    "supernova"
+    "curiosity",
+    "gagan2",
+    "roman"
    ],
-   "src": "NASA Science, ESCAPADE blog: NASA’s ESCAPADE Captures Parting Images of Earth on Its Way to Mars, 23 Nov 2026 (Vanessa Thomas, NASA Goddard)",
-   "img": "https://assets.science.nasa.gov/content/dam/science/missions/escapade/ESCAPADE-Earth-vis-color.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-   "credit": "Photo: NASA/UC Berkeley/Northern Arizona University"
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg",
+   "credit": "Image: NASA/JPL-Caltech",
+   "src": "NASA/JPL, “NASA's MoonFall Lunar Drones Taking Shape at JPL”, 23 Dec 2026",
+   "big": 0
   },
   {
-   "id": "cygnus",
-   "dom": "space",
-   "lab": "Space · Tomorrow night",
-   "hot": 0,
-   "big": 0,
-   "art": "cygnus",
-   "cap": "11:47 pm tomorrow: a cargo ship named after Jim Lovell lifts off. A robot arm catches it",
-   "num": "11,000 lb",
-   "nums": "about 5,000 kg of science, supplies and equipment aboard the Cygnus XL spacecraft, the S.S. James ‘Jim’ A. Lovell",
-   "p1": "Northrop Grumman’s CRS-25 cargo mission to the International Space Station is due to launch no earlier than 10:47 am US Eastern time on Sunday 29 November, which is 11:47 pm on Sunday night in Singapore, on a SpaceX Falcon 9 from Space Launch Complex 40 at Cape Canaveral. The Cygnus XL is named after Jim Lovell, the Apollo 13 commander. It cannot dock by itself: on Tuesday 1 December at 2:35 am Eastern (3:35 pm Singapore time, after school) NASA astronauts Jessica Watkins and Luke Delaney will grab it with the Canadarm2 robotic arm.",
-   "p2": "Why it matters: the experiments aboard are about improving cancer and osteoarthritis drug delivery, predicting cancer spread, treating muscle loss, improving radiation sensing and growing food on long missions. The ship stays until May 2027, then leaves full of rubbish and burns up on re-entry.",
-   "deep": [
-    [
-     "A busy fortnight in orbit",
-     "A Russian Progress 97 freighter launched from Baikonur at 5:17 am Eastern on Tuesday 24 November carrying about three tons of food, fuel and supplies, and docked to the Rassvet module at 7:08 am Eastern on Thursday 26 November (8:08 pm Singapore time), which was Thanksgiving Day in the US. NASA’s station blog says the crew is now Expedition 75."
-    ],
-    [
-     "Also this week: a 27-year-old satellite signs off",
-     "NASA’s Terra satellite, launched in December 1999 and designed to last six years, stops collecting science data on Tuesday 1 December. The team will use its remaining fuel to lower its orbit, then switch everything off in January 2027. Its data stays free for anyone to use."
-    ],
-    [
-     "And next week: a new telescope’s first pictures",
-     "NASA’s Roman Space Telescope, launched on 30 August on a Falcon Heavy and now heading to the Sun-Earth Lagrange point L2, releases its first images in a live broadcast at 3:30 pm Eastern on Monday 7 December, which is 4:30 am on Tuesday 8 December in Singapore. NASA says the public can “adopt” a pixel of the first images and receive a digital trading card."
-    ]
-   ],
-   "rel": [
-    "dragoncam",
-    "farewell",
-    "laserstation"
-   ],
-   "src": "NASA media advisory M26-089, NASA Sets Coverage for Northrop Grumman CRS-25 Launch, 18 Nov 2026 · NASA space station blog, 24–26 Nov 2026 · NASA Science, NASA’s Terra Mission to End, 17 Nov 2026 · NASA media advisory M26-088, 17 Nov 2026",
-   "img": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20260411-ph-nrg01-0009large.jpg",
-   "credit": "Photo: Northrop Grumman (the CRS-24 launch, 11 April 2026)"
-  },
-  {
-   "id": "supernova",
-   "dom": "space",
-   "lab": "Space · Exploding star",
-   "hot": 0,
-   "big": 0,
-   "art": "supernova",
-   "cap": "A star blew up 50 million light-years away. Everyone wants a telescope on it",
-   "num": "1.44 suns",
-   "nums": "the mass a white dwarf must reach before it reignites and destroys itself in a type Ia supernova",
-   "p1": "Supernova SN 2026ahvu was spotted on 2 November in the galaxy NGC 1433, perhaps 50 million light-years away or less, and classified within a day as a type Ia: a white dwarf, the dead core of a star, that pulled in enough mass from a companion to pass about 1.44 times the Sun’s mass and detonate. Science News reported on 25 November that astronomers everywhere are pointing instruments at it; Gemini South in Chile imaged it on 9 November, where it shows as a bright blue point beside the galaxy.",
-   "p2": "Why the rush: supernovae this close are rare, and nobody is sure what sets a type Ia off. Preliminary findings posted on 6 November suggest the white dwarf was less than 100 million years old, young for this kind of explosion.",
-   "deep": [
-    [
-     "The open question",
-     "Astronomers do not yet know whether the companion that fed the white dwarf was a second white dwarf or a still-burning star. Radio telescopes are being lined up to look for the signs; Yvette Cendes of the University of Oregon is coordinating that effort. Her words: “They happen so rarely at this distance that it could hopefully help us figure out why this white dwarf exploded.”"
-    ],
-    [
-     "In their words",
-     "Sumit Sarbadhicary, an astrophysicist at Johns Hopkins University: “I think almost everyone in the world is trying to trigger a telescope and look at this.” He calls these explosions “enduring mysteries for us for decades.”"
-    ],
-    [
-     "How far is 50 million light-years?",
-     "Light from this explosion set out about 50 million years ago and is only now reaching Earth. Compare Voyager 1, which after 49 years of flying has just passed one light-day from Earth. The supernova is roughly 18 billion times farther away."
-    ]
-   ],
-   "rel": [
-    "farewell",
-    "zeta",
-    "twoclocks"
-   ],
-   "src": "Science News, A cosmically close supernova may spill the stellar explosion’s secrets, 25 Nov 2026 (Meghan Bartels)",
-   "img": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/112326_MB_supernova_main.jpg",
-   "credit": "Image: International Gemini Observatory/NOIRLab/NSF/AURA, via Science News"
-  },
-  {
-   "id": "newland",
-   "dom": "earth",
-   "lab": "Earth · New land",
-   "hot": 0,
-   "big": 0,
-   "art": "newland",
-   "cap": "An island grew by 90 football fields in two weeks. Radar saw it through the clouds",
-   "num": "+50 hectares",
-   "nums": "about 125 acres of new beach added to Iwo Jima by an undersea eruption, making the island about 1.7 percent bigger",
-   "p1": "On Iwo Jima, seismic sensors recorded a sharp rise in activity on 27 October 2026; on 28 October NASA’s new NISAR radar satellite saw a large disturbance in the water off the south-east coast despite heavy cloud, and on 16 November Japan’s Coast Guard reported that new land had formed. Landsat 9 took the before picture on 26 October and the after picture on 11 November: a new triangular piece of land joined to the beach, a faint plume and rafts of floating pumice.",
-   "p2": "Why it may not last: Daniel Slayback of NASA Goddard says “I imagine we’ll see this new land wash away within a few months,” adding “we’ll have to wait and see.” An eruption in 2023 built land in the same area that eroded within a few weeks; another erupted off the west coast in August 2025.",
-   "deep": [
-    [
-     "Radar versus camera",
-     "Landsat’s camera needs daylight and clear sky. NISAR sends out radar pulses and reads the echoes, so it works through cloud and at night. That is how the eruption was spotted the day after the quakes began, weeks before anyone could photograph the new beach."
-    ],
-    [
-     "The same beach as 1945",
-     "The new land adjoins the south-east beach where US troops landed on 19 February 1945. The island has done this before: the 2023 eruption off the same coast built new land that was gone within a few weeks."
-    ],
-    [
-     "Where to look in the image",
-     "In the 11 November Landsat image an infrared signature is marked near the vent: the heat of fresh volcanic material showing up in wavelengths your eyes cannot see. The pale streaks are pumice, rock so full of gas bubbles that it floats."
-    ]
-   ],
-   "rel": [
-    "laserstation",
-    "nmrs",
-    "cygnus"
-   ],
-   "src": "NASA Earth Observatory, Eruption Extends Iwo Jima’s Beach, Image of the Day 24 Nov 2026 (images Michala Garrison, story Adam Voiland)",
-   "img": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima's-beach/iwojima_oli2_20261111_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-   "credit": "Photo: NASA Earth Observatory / Michala Garrison, Landsat 9 data from USGS"
-  },
-  {
-   "id": "laserstation",
-   "dom": "earth",
-   "lab": "Earth · Space laser",
-   "hot": 0,
-   "big": 0,
-   "art": "laserstation",
-   "cap": "NASA’s new laser fires thousands of times a second at satellites, from the Arctic",
-   "num": "1,000s / s",
-   "nums": "pulses per second from the new laser ranging station at Ny-Ålesund, Svalbard, up from tens per second in the older systems",
-   "p1": "On 12 October NASA’s next-generation satellite laser ranging system began work at the Ny-Ålesund Geodetic Observatory on Svalbard, Norway, run by the Norwegian Mapping Authority. It is the first of NASA’s new-generation stations in operation and the northernmost laser ranging facility on Earth. The idea is simple: fire a laser pulse at a satellite fitted with mirrors, time the echo, and you know its distance. NASA photographed the beam firing under the aurora on 7 October.",
-   "p2": "Why it matters to your phone: laser ranging pins down the “terrestrial reference frame”, the coordinate system behind GPS, sea-level and ice-mass tracking and plate motion. Stephen Merkowitz, who runs NASA’s Space Geodesy Project: “If you want to know where your satellite observation is on a map, you need to have it in the proper reference frame.”",
-   "deep": [
-    [
-     "Counting single photons",
-     "The new sensors can register a single photon, so far less light needs to bounce back from the satellite. With pulses coming thousands of times a second instead of tens, the station catches more satellites, more accurately."
-    ],
-    [
-     "Why so far north",
-     "Polar-orbiting satellites pass over the poles every lap. From NASA Goddard in Maryland a station catches a given one about two or three times a day; from Ny-Ålesund, almost every orbit. The site is next to a bird sanctuary, so during the summer breeding season the station is run remotely."
-    ],
-    [
-     "Sixty years of lasers",
-     "Satellite laser ranging began more than 60 years ago at Goddard and is now done at more than 40 stations worldwide. NASA is building two more of the new systems to replace the old ones at Goddard and at the McDonald Geodetic Observatory in Texas. Merkowitz: “We wanted newer systems that could track more objects, and track them more accurately and precisely.”"
-    ]
-   ],
-   "rel": [
-    "newland",
-    "twoclocks",
-    "cygnus"
-   ],
-   "src": "NASA Earth Observatory, Laser Focus at the Top of the World, 23 Nov 2026 (Lindsey Doermann); laser photo by Julie Horvath (KBR)",
-   "img": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbardzm_oli2_20260730_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-   "credit": "Image: NASA Earth Observatory / Lauren Dauphin, Landsat 9, 30 July 2026"
-  },
-  {
-   "id": "zeta",
+   "id": "riemann",
    "dom": "numbers",
-   "lab": "Numbers · Riemann",
+   "lab": "Numbers · The big one",
    "hot": 1,
-   "big": 0,
-   "art": "zeta",
-   "cap": "Maths’ most famous open problem, posed in 1859, may have fallen. The proof: 250,000 pages",
-   "num": "250,000",
-   "nums": "pages in the proof of the Riemann hypothesis posted on 20 November and checked by computer the next day",
-   "p1": "The Riemann hypothesis, posed in 1859, says where the “zeros” of a certain function lie, and with them the hidden pattern in the prime numbers. On 20 November the mathematician Levent Alpöge, who works at Anthropic, posted a proof he says he built over six weeks working back and forth with Anthropic’s AI, Claude. Independent mathematicians confirmed the result the next day, according to a joint statement from the Lean Focused Research Organization and the Mathlib Initiative: the proof was checked with Lean, software that turns mathematical arguments into code that a computer can verify line by line.",
-   "p2": "Not everyone agrees. The Association for Human Mathematics said on 20 November that it disputes the proof’s validity and says no human can claim responsibility for it, arguing that no mathematician can “confirm with full certainty that the proof is correct.” Mathematicians are still translating the 250,000 pages into a form humans can follow.",
+   "art": "primes",
+   "cap": "The most famous unsolved problem in mathematics looks solved — by a person and an AI together",
+   "num": "167 years",
+   "nums": "since Riemann asked the question, in 1859",
+   "p1": "On 20 November, Levent Alpöge, a mathematician at Anthropic, posted a proof of the Riemann hypothesis — a question from 1859 about how prime numbers are spread out among all the other numbers. He had worked back and forth with Claude, an AI, for more than six weeks. Other mathematicians confirmed it the next day.",
+   "p2": "“Claude far outpaced me near the finish line,” Alpöge said.",
    "deep": [
     [
-     "In their words",
-     "Ken Ono, a mathematician at Axiom Math and the University of Virginia: “As a mathematical landmark, it really doesn’t get bigger than this.” Bryna Kra of Northwestern University: “It’s an historic achievement,” while stressing that this was not AI alone: Alpöge is an experienced mathematician who guided the process."
+     "How anyone checks something this large",
+     "The proof is written in Lean, software that turns a mathematical argument into code and checks every logical step. It runs to roughly 17 million lines. The groups behind Lean and its library Mathlib said: “We have full confidence that Alpöge's proof of the Riemann hypothesis is correct.” Ken Ono put the problem plainly: “I don't know how a single human being could hold all of the ideas in their mind.”"
     ],
     [
-     "What was checked",
-     "Claude verified its own steps in Lean and had access to Mathlib, a library of already-proven results. The exact version of Claude used has not been disclosed. Alpöge also claims to have proven the generalized Riemann hypothesis, a broader form of the conjecture."
+     "Why mathematicians care so much",
+     "A great many results were written down assuming Riemann was true, waiting for someone to prove it. Ono: “It's an earthquake throughout mathematics.”"
     ],
     [
-     "Will it spread?",
-     "Gary Marcus, a cognitive scientist at New York University, doubts that AI’s skill at maths will carry over to open-ended fields such as biology, business or robotics, calling it “not at all obvious.” A question you can test on yourself: does help with one hard problem make you better at the next one, or just faster at this one?"
+     "It was not a button press",
+     "Bryna Kra, a mathematician who watched it closely, says Alpöge “did not just ask for the proof then 'push a button and wait'”. Her point: “There is someone to stand behind [the proof].”"
+    ],
+    [
+     "And the argument about what it means",
+     "Gary Marcus, a long-standing sceptic, thinks mathematics is a special case, because every step can be checked by machine: “You can do that in math,” he says, but “You can't do it, in general, in the open-ended world.” Mathematicians are still translating the proof into something a human can read. Kra: “This is opening up more questions than it answers.”"
     ]
    ],
    "rel": [
-    "ai17",
-    "supernova",
-    "twoclocks"
+    "aicraft",
+    "kilogram",
+    "organs"
    ],
-   "src": "Science News, The Riemann hypothesis appears to be solved, with AI’s help, 23 Nov 2026 (Emily Conover and Kathryn Hulick)"
+   "img": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_Reimann_proof_AI_feat.jpg",
+   "credit": "Image: Science News Explores",
+   "src": "Science News Explores, “Math's biggest mystery appears solved — with some help from AI”, Emily Conover & Kathryn Hulick, 18 Dec 2026",
+   "big": 0
   },
   {
-   "id": "eagle",
-   "dom": "life",
-   "lab": "Life · Hunters",
+   "id": "roman",
+   "dom": "space",
+   "lab": "Space · First light",
+   "art": "roman",
+   "cap": "A new telescope photographed a nebula in nine hours. Older ones would have needed a month.",
+   "num": ">1,000,000,000",
+   "nums": "pixels in one picture of the Carina Nebula Complex",
+   "p1": "NASA released the first seven images from the Nancy Grace Roman Space Telescope on 7 December. The headline one shows the Carina Nebula Complex: more than a billion pixels at full resolution, stitched from three fields of view, covering about 19,000 square light-years.",
+   "p2": "Roman launched on 30 August 2026. Full science operations start by 1 January 2027, and NASA is making all the data public.",
+   "deep": [
+    [
+     "Same mirror, different job",
+     "Roman's mirror is 2.4 m across — exactly the same size as Hubble's. The difference is the camera behind it, which takes in at least 100 times more sky in a single shot. Hubble looks deeply at small patches. Roman sweeps."
+    ],
+    [
+     "Why nine hours is the headline, not the pixels",
+     "NASA's estimate is that other telescopes would have needed more than a month of observing to cover that same area at the same resolution. When a survey gets 100 times faster, questions that were impractical become routine — you can watch the whole sky change instead of sampling it."
+    ],
+    [
+     "What it is actually for",
+     "Dark matter, dark energy, and planets around other stars. The first images also tested technologies meant for photographing those planets directly, rather than inferring them from a star's wobble or dimming."
+    ],
+    [
+     "Who it is named after",
+     "Nancy Grace Roman, NASA's first chief astronomer, known as the “Mother of Hubble” for pushing that telescope into existence."
+    ]
+   ],
+   "rel": [
+    "curiosity",
+    "moonfall",
+    "calheat"
+   ],
+   "src": "NASA, “NASA Releases First Images From Nancy Grace Roman Space Telescope”, 7 Dec 2026",
    "hot": 0,
-   "big": 0,
-   "art": "eagle",
-   "cap": "A 5 kg eagle can kill a 25 kg baboon. The proof: skulls punctured through the eye sockets",
-   "num": "22–26 kg",
-   "nums": "the estimated weight of the adult male baboons killed on the Ennedi Plateau in Chad, roughly twice the largest primate known to have been raptor prey before",
-   "p1": "Researchers examining the remains of adult male olive baboons from the Ennedi Plateau in north-eastern Chad found three skulls with clear punctures through the eye sockets and two skeletons with gashes across the shoulder bones. The most likely hunter, they report in the American Journal of Biological Anthropology on 18 November, is Verreaux’s eagle, a bird of about 5 kg. The baboons’ weights, worked out from the heads of their thigh bones, were about 22 to 26 kg.",
-   "p2": "Why it matters for us: the authors suggest that attack from the air may have pushed our ancient relatives towards tighter groups and the shouted alarm calls that came before language. Australopithecus, around 4 to 2 million years ago, was about baboon-sized, and the 2.8-million-year-old Taung child skull has puncture marks that some argue came from a raptor.",
+   "big": 0
+  },
+  {
+   "id": "gagan2",
+   "dom": "space",
+   "lab": "India · Space",
+   "art": "gagan",
+   "cap": "India's first spaceflight test slipped again. The hold-up is the parachutes.",
+   "num": "10",
+   "nums": "parachutes, of four different types, in the crew module's landing system",
+   "p1": "On 23 December the government told the Lok Sabha that G1, the first uncrewed Gaganyaan flight, is now targeted for the first quarter of 2027. It had been expected in December 2026. The first crewed flight, H1, is targeted by 2028.",
+   "p2": "The rocket stages are built and ready. What is still being proved is everything that brings the capsule back down safely.",
    "deep": [
     [
-     "How a small bird kills a big animal",
-     "Nobody saw an attack. The pattern of damage, talons through the eyes and across the shoulders, matches a strike from above. Cat Hobaiter, a primatologist at the University of St Andrews: “It’s pretty brutal, but it’s pretty quick.”"
+     "Ten parachutes, four kinds",
+     "On 15 December a new two-stage main parachute design was tested at Sheopur, Madhya Pradesh. An instrumented platform weighing about 5.25 tonnes was dropped from an Air Force IL-76 at 2.5 km. ISRO ran it with DRDO, the Air Force and the Army."
     ],
     [
-     "What is not certain",
-     "Punctures could have other causes, and the human-ancestor link is a suggestion, not a finding. Scott McGraw, an evolutionary biologist at Ohio State University who was not involved: “I found the evidence pretty compelling.”"
+     "Why open a parachute in two stages",
+     "A parachute that opens fully in one go would jerk the capsule — and anyone inside — very hard. Reefing holds it partly closed first, then lets it open the rest of the way. Same total force, spread over seconds instead of an instant."
     ],
     [
-     "A number to hold onto",
-     "Five kilograms is about the weight of a house cat. The baboons it killed weighed four to five times as much as the bird."
+     "What still has to happen",
+     "G1 is followed by two more uncrewed flights, G2 and G3, in the same configuration, before anybody flies. The Navy leads recovery."
+    ],
+    [
+     "A date that keeps moving",
+     "The programme was first announced with a 2022 target. Schedules slip when the thing being tested is a way of keeping people alive, and a slip is usually the sign of a test that did not pass yet — which is the system working."
     ]
    ],
    "rel": [
-    "nmrs",
-    "newland",
-    "fallrhythm"
+    "moonfall",
+    "curiosity",
+    "roman"
    ],
-   "src": "Science News, Eagles may prey on adult baboons, hinting at a danger our ancestors faced, 24 Nov 2026 (Jay Bennett)"
+   "src": "PIB / Department of Space, Lok Sabha written reply by Dr Jitendra Singh, 23 Dec 2026 · ISRO, Integrated Main Parachute Air Drop Test",
+   "hot": 0,
+   "big": 0
   },
   {
-   "id": "nmrs",
+   "id": "calheat",
+   "dom": "earth",
+   "lab": "Earth · Ocean",
+   "art": "nino",
+   "cap": "The sea off California has been in a heat wave for a year — and this month it hit 5 °C above normal",
+   "num": "100+",
+   "nums": "days this year with record sea temperatures off Southern California",
+   "p1": "On 9 December, satellites measured much of California's coastal water more than 9 °F (5 °C) above average. Southern sites have set record highs on more than 100 days this year.",
+   "p2": "The marine heat wave started in December 2025, before El Niño arrived. When El Niño arrived, the heat already in the water made its effects greater still. NOAA expects it to last into early 2027.",
+   "deep": [
+    [
+     "What counts as a marine heat wave",
+     "Five or more days warmer than 90% of all previous observations for that time of year. Not a hot afternoon — a run of days outside what the record says is normal."
+    ],
+    [
+     "How El Niño piled on",
+     "Weakened trade winds let warm water slosh eastwards in pulses called Kelvin waves. The warm surface layer thickened, heated further, and stopped cool water welling up from below. What struck the scientists most was not the surface but the depth — the warmth runs right down through the water column."
+    ],
+    [
+     "Warm water takes up more room",
+     "Heat makes water expand. So the sea level along the coast rises temporarily, just from the warmth — which matters when a high tide or a storm arrives on top of it."
+    ],
+    [
+     "What moves, and where",
+     "That upwelling of cool water from below is what carries nutrients to the surface and feeds the fisheries. Without it, tropical species turn up farther north than usual, and cool-water species move north and deeper."
+    ]
+   ],
+   "rel": [
+    "chilli",
+    "roman",
+    "organs"
+   ],
+   "img": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1024&h=682&fit=clip",
+   "credit": "Image: NASA Earth Observatory / Lauren Dauphin, using MUR data",
+   "src": "NASA Earth Observatory, “Record Heat in California's Coastal Waters”, Lindsey Doermann, 14 Dec 2026",
+   "hot": 0,
+   "big": 0
+  },
+  {
+   "id": "chilli",
    "dom": "sg",
-   "lab": "Singapore · St John’s Island",
+   "lab": "Singapore · Food science",
+   "art": "chilli",
+   "cap": "In mice, chilli slows weight gain — and NTU found the burn has nothing to do with it",
+   "p1": "The old explanation was that capsaicin, the chemical that makes chilli hot, triggers a heat-and-pain receptor called TRPV1, and the body burns extra calories reacting to it. NTU scientists bred mice without that receptor, so they could not feel the burn at all, and put capsaicin in their drinking water alongside a high-fat diet. Normal mice avoid that water. These ones drank it like plain water.",
+   "p2": "They still gained much less weight, and handled sugar better. NTU announced it on 21 December; the paper ran in Nutrients in November.",
+   "deep": [
+    [
+     "The experiment that found the real cause",
+     "The team then wiped out the mice's gut bacteria with antibiotics. The effect vanished — the treated mice gained weight just as fast as everyone else. So the bacteria were doing the work, not the burn."
+    ],
+    [
+     "What the bacteria change",
+     "Capsaicin shifted the balance of the gut microbiome towards beneficial bacteria, and that remodelled community made the mice absorb less fat from their food. The mice ate the same amount of food as the others. They just took in fewer of its calories."
+    ],
+    [
+     "The detail that gives it away",
+     "Ursula Amanda Sundoro, one of the lead authors, on the mice without the receptor: “They had absolutely no sensory perception of the heat.” And they were still protected."
+    ],
+    [
+     "Before you reach for the chilli",
+     "Mice are not people, and this is one paper. Asst Prof Tan Hwei Ee, who led it, calls it “an exciting new avenue for obesity science” — an avenue, not an answer."
+    ]
+   ],
+   "rel": [
+    "calheat",
+    "organs",
+    "wifi"
+   ],
+   "img": "https://www.ntu.edu.sg/media/images/librariesprovider108/hub-stories/capsaicin-story-main-visual.jpg?sfvrsn=22fb6054_1",
+   "credit": "Photo: NTU Singapore",
+   "src": "NTU Singapore, “NTU Singapore scientists uncover chilli fights weight gain without the burn”, 21 Dec 2026 · Nutrients, 4 Nov 2026",
    "hot": 0,
-   "big": 0,
-   "art": "plankton",
-   "cap": "Singapore’s island marine lab gets a new name, a new ship and a plankton camera",
-   "num": "20+",
-   "nums": "species new to science found in Singapore’s waters by the station’s scientists in the past five years, including a box jellyfish and a sea anemone",
-   "p1": "On 25 November President Tharman Shanmugaratnam opened Marine Science Week at St John’s Island, where the St John’s Island National Marine Laboratory, set up in 2016, was renamed the National Marine Research Station. Hosted by NUS and funded by the National Research Foundation, it will lead a new network, the Southeast Asia Marine Research Stations, with more than 10 core member institutions in Singapore, Indonesia, Malaysia, the Philippines and Thailand. A new research vessel will replace the RV Galaxea, which has carried fieldwork for 18 years.",
-   "p2": "The kit: two new imaging instruments, the Imaging FlowCytobot and the FlowCam Macro, photograph plankton as water streams past, so scientists can count and identify what is drifting in the Strait without a microscope slide. In five years the station’s scientists have found more than 20 species new to science in local waters, among them the sea anemone Macrodactyla fautinae and the box jellyfish Chironex blakangmati.",
+   "big": 0
+  },
+  {
+   "id": "kilogram",
+   "dom": "matter",
+   "lab": "Physics · Measurement",
+   "art": "kilo",
+   "cap": "Until 2019 the kilogram was a lump of metal in a vault near Paris. Now it is a number.",
+   "num": "6.62607015×10⁻³⁴",
+   "nums": "joule-seconds — the Planck constant, fixed by definition since 20 May 2019",
+   "p1": "For about 130 years, one platinum-iridium cylinder near Paris was the kilogram. Every kilogram anywhere else was a copy of a copy of it. The problem: it drifted. Its official copies slowly disagreed with it by tiny amounts, and nobody could say which one had changed — because by definition the original was always right.",
+   "p2": "So the world stopped using an object, and fixed a number instead.",
    "deep": [
     [
-     "Why a network",
-     "Dr Jani Tanzil, the station’s director: “Our oceans are seamlessly interconnected and marine currents and ecosystems do not stop at national borders.” The network’s working groups cover five areas: linking science to policy, sharing equipment, regional visibility and funding, training and researcher exchange, and sharing marine data."
+     "How you weigh something with electricity",
+     "A Kibble balance holds a mass up with magnetic force rather than with another mass. Then it runs the same coil through the same magnet at a known speed and measures the voltage that produces. Match the mechanical power to the electrical power and the strength of the magnet cancels out — which is the whole trick, because that is the one thing nobody can measure precisely. What is left gives you the mass in terms of voltage, resistance, gravity, speed and the Planck constant."
     ],
     [
-     "In the President’s words",
-     "“Climate change, the loss of biodiversity and the health of our oceans are not separate problems, but deeply connected.” Marine Science Week runs from 25 November to 2 December 2026 and marks ten years of the island laboratory."
+     "What that takes",
+     "Gravity measured on the spot with an absolute gravimeter, because it differs from place to place. The coil's speed tracked by laser interferometry, at the scale of the wavelength of the light. NIST's balance pinned the Planck constant to within 34 parts per billion."
     ],
     [
-     "First in the region",
-     "NUS calls the Southeast Asia Marine Research Stations network the first of its kind in the region. The station is funded by the National Research Foundation under the RIE2030 plan, and the new instruments and vessel are part of its expanded role."
+     "Why a number beats an object",
+     "A number has no scratches, collects no dust, and does not need to be flown to Paris for comparison. Anyone, anywhere, can build the apparatus and get the same kilogram. It also works at any size: a tabletop version can produce a 1.52834 gram mass as readily as a round 1.00000 gram one."
+    ],
+    [
+     "The cylinder still exists",
+     "Physical weights are still the practical way to calibrate a scale day to day. They are just no longer the definition. They are copies of an idea now, not of an object."
     ]
    ],
    "rel": [
-    "newland",
-    "eagle",
-    "fuselage"
+    "riemann",
+    "wifi",
+    "roman"
    ],
-   "src": "NUS News, National Marine Research Station launch and SEAMaRS network, 25 Nov 2026",
-   "img": "https://content.presspage.com/uploads/2580/232c4b33-b870-4ff7-80f7-c4f987bf9768/1920_croppedvin30206e.jpg?10000",
-   "credit": "Photo: NUS News (launch of the National Marine Research Station, 25 Nov 2026)"
-  },
-  {
-   "id": "fuselage",
-   "dom": "matter",
-   "lab": "India · Cabin noise",
+   "src": "NIST, “SI Redefinition: The Kilogram” and “The Kibble Balance”",
    "hot": 0,
-   "big": 0,
-   "art": "fuselage",
-   "cap": "Why does a plane cabin hum? IIT Kanpur is building a fuselage that never flies, to shake",
-   "num": "6 months",
-   "nums": "the length of Phase 1 of the IIT Kanpur and Rolls-Royce project on aircraft cabin noise, launched on 25 November",
-   "p1": "Engine noise reaches you in a plane two ways: through the air, and through the metal. The second kind, called structure-borne noise, is engine vibration travelling along the airframe into the cabin walls and floor. On 25 November IIT Kanpur and Rolls-Royce launched a research project on exactly that. At its heart will be an experimental aircraft fuselage model, designed as an integrated system of systems to imitate an aircraft in flight, with a mechanical vibration source standing in for the engine and an array of acoustic and vibration sensors to record how the shaking spreads and what it sounds like inside.",
-   "p2": "Why a model: Rolls-Royce has a numerical method that predicts cabin noise on a computer. The IIT Kanpur rig exists to check it against reality. Phase 1 runs six months, with later phases possible; it follows an agreement the two signed earlier in 2026 covering research, joint projects, internships and skills.",
-   "deep": [
-    [
-     "In their words",
-     "Prof. Manindra Agrawal, Director of IIT Kanpur, said the project “offers an opportunity to investigate an important aspect of aircraft cabin comfort.” Sashi Mukundan, Executive Vice President of Rolls-Royce India, said the company is “proud to be advancing internships and knowledge-sharing initiatives.”"
-    ],
-    [
-     "Who was there",
-     "Prof. Abhay Karandikar, a member of NITI Aayog, and Andy Rix, Associate Fellow in Rotor Dynamics at Rolls-Royce, joined the launch with Raghavendra Saroor, Programme Manager for Future Defence Programmes at Rolls-Royce. The release points to the Rolls-Royce Trent XWB as an example of low-noise engine technology."
-    ],
-    [
-     "Something you can feel",
-     "Next time you fly, rest your palm flat on the window frame, then on the seat arm, then on the floor through your shoe. The hum you feel is structure-borne noise taking different routes. The IIT Kanpur rig measures those routes with sensors instead of palms."
-    ]
-   ],
-   "rel": [
-    "fallrhythm",
-    "exo",
-    "nmrs"
-   ],
-   "src": "IIT Kanpur, Information and Media Outreach Cell: Rolls-Royce and IIT Kanpur Launch Research Project to advance Aircraft Cabin Noise Reduction, Kanpur, 25 Nov 2026",
-   "img": "https://iitk.ac.in/data/media/press_release/Rolls-Royce-and-%20IIT-Kanpur-launch-RnD-Project.jpeg",
-   "credit": "Photo: IIT Kanpur"
+   "big": 0
   },
   {
-   "id": "twoclocks",
-   "dom": "matter",
-   "lab": "Physics · Relativity",
-   "hot": 0,
-   "big": 0,
-   "art": "twoclocks",
-   "cap": "Your head is older than your feet. NIST proved it by lifting a clock 33 centimetres",
-   "num": "90 billionths",
-   "nums": "of a second: how much more time passes for your head than your feet over a 79-year lifetime, if you stand up a lot",
-   "p1": "In 2010 physicists at NIST, the US measurement institute, compared two aluminium-ion clocks, each good to one second in about 3.7 billion years, and raised one of them 33 centimetres, about a foot. The higher clock, feeling slightly less gravity, ran faster, exactly as Einstein’s general relativity predicts. The difference over a 79-year lifetime comes to approximately 90 billionths of a second. In another run they made the ion in one clock move at several metres per second, like a slow car, and that clock ran slow, as special relativity predicts.",
-   "p2": "Try it in your head: hold a 30 cm ruler from your chin up. That height difference is enough for a modern clock to measure. Gravity does not just pull on things; it changes how fast time passes, and the effect is there between your head and your feet right now.",
-   "deep": [
-    [
-     "Then they did it across one millimetre",
-     "In 2022 Jun Ye’s group at JILA (NIST and the University of Colorado) measured the same stretching of time across a gap of just a millimetre inside a cloud of about 100,000 ultracold strontium atoms. The shift was 0.0000000000000000001 (10 to the power −19), resolved after about 30 minutes of averaging; the atoms ticked in unison for 37 seconds, a record, and the comparison was 50 times better than any before it. Ye won the Wolf Prize in Physics in October 2026."
-    ],
-    [
-     "This week: Einstein tested 2,450 m under the sea",
-     "Physics World reported on 27 November that the KM3NeT collaboration’s ORCA detector, about 2,450 m deep and about 40 km off Toulon, France, found no violation of Lorentz invariance in 18 months of data from its first six detection units (108 are planned). The rule being tested: physics should work the same for anyone moving at a steady speed, wherever they are. Those 18 months were on par with 12 years of data from Japan’s Super-Kamiokande."
-    ],
-    [
-     "Why clocks are the test",
-     "A clock is the only instrument that measures time itself, so any theory about time has to show up in clocks. The aluminium ion in NIST’s clock vibrates over a million billion times a second; that is the tick."
-    ]
-   ],
-   "rel": [
-    "laserstation",
-    "fallrhythm",
-    "supernova"
-   ],
-   "src": "NIST, NIST Clock Experiment Demonstrates That Your Head is Older Than Your Feet, 28 Sep 2010 · NIST, JILA Atomic Clocks Measure Einstein’s General Relativity at Millimeter Scale, 16 Feb 2022 · Physics World, Underwater neutrino detector sets new limits on Einstein’s special relativity, 27 Nov 2026 (Isabelle Dumé)"
-  },
-  {
-   "id": "fallrhythm",
-   "dom": "matter",
-   "lab": "Physics · Falling",
-   "hot": 1,
-   "big": 0,
-   "art": "fallrhythm",
-   "cap": "Tie clips to a string at 10, 40, 90, 160 and 250 cm. Drop it. They land in a perfect beat",
-   "num": "1, 4, 9, 16, 25",
-   "nums": "the spacings, in units of 10 cm, that make falling weights land at equal time intervals: the square numbers",
-   "p1": "The Exploratorium’s Falling Rhythm: take a 3 m cord and tie binder clips (or 15 g fishing weights) at 10, 40, 90, 160 and 250 cm from the bottom end. Hold it by the top mark with the bottom just touching a baking tray or board set at 45 degrees to make the clicks loud, and let go. You hear an even tick-tick-tick-tick-tick. Now make a second cord with clips every 50 cm, at 50, 100, 150, 200 and 250 cm, and drop that. The beat speeds up.",
-   "p2": "Why: gravity accelerates each weight, so the distance it falls grows with the square of the time. For equal time gaps the distances must go 1, 4, 9, 16, 25, which is 10, 40, 90, 160, 250 cm. The gaps between those are 30, 50, 70, 90 cm: the odd numbers. Add consecutive odd numbers to 1 and you get the squares.",
-   "deep": [
-    [
-     "Do the sum",
-     "Fall time from height d is √(2d ÷ g). For 10 cm with g = 9.8 m/s² that is √(0.2 ÷ 9.8) = 0.14 s; for 40 cm it is 0.29 s; for 250 cm, 0.71 s. Each clip lands about 0.14 s after the one before. That is the beat you hear."
-    ],
-    [
-     "Measure g with your phone",
-     "The Exploratorium’s Falling for Gravity snack: tape a 2 m tape measure to a wall with zero at the top, drop a small torch beside it onto a towel and film at 30 frames per second, so each frame is about 0.033 s. Step through the frames, note the height in each, and work out the speed between frames. In the page’s example the light falls from 0.40 m to 0.51 m between 0.297 s and 0.330 s: 0.11 m in 0.033 s is 3.33 m/s, and 3.33 m/s after 0.33 s gives an acceleration of 10 m/s². The accepted value is about 9.8 m/s²."
-    ],
-    [
-     "Where to drop it",
-     "Three metres is more than a room. Stand on a chair, or use a stairwell and drop onto a tray at the bottom. Plot distance against time for the torch video and you get a curve, not a straight line: d = ½gt²."
-    ]
-   ],
-   "rel": [
-    "twoclocks",
-    "spaghetti",
-    "exo"
-   ],
-   "src": "Exploratorium Science Snacks, Falling Rhythm · Exploratorium Science Snacks, Falling for Gravity"
-  },
-  {
-   "id": "spaghetti",
+   "id": "wifi",
    "dom": "try",
-   "lab": "Try it · 10 min",
-   "hot": 0,
-   "big": 0,
-   "art": "spaghetti",
-   "cap": "Spaghetti and a few mini marshmallows show how your phone knows which way is up",
-   "num": "500 µm",
-   "nums": "half a millimetre: roughly the size of the accelerometer chip inside a phone, which works on the same idea as a marshmallow on a noodle",
-   "p1": "The Exploratorium’s Spaghetti Accelerometer. You need three strands of uncooked spaghetti (plus spares), some mini marshmallows and a small block about 4 × 4 × 5 cm with three narrow holes, one in the top centre and two in different sides at different heights. Push a mini marshmallow onto the end of each strand so it droops a little, then plant the strands in the holes. Now slide the block along the table in the direction one strand points, move it straight up and down, and tilt it so one strand points up.",
-   "p2": "What you see: when the block starts moving the marshmallows lag behind and seem to swing backwards; when it stops they keep going and lurch forwards. That is inertia: things keep doing what they were doing until a force acts. The electronic accelerometer in your phone is about 500 micrometres across, and it senses orientation and motion in the same way, with a tiny mass that lags when the phone moves.",
+   "lab": "Try it · Your phone",
+   "art": "wifi",
+   "cap": "Find out what in your house is eating the Wi-Fi. You need a phone and some kitchen foil.",
+   "num": "2.4 & 5",
+   "nums": "the two frequencies, in GHz, your router is shouting at",
+   "p1": "Wi-Fi is radio — the same kind of wave as light, just much longer. Some things let light through and some block it. The same is true of radio, but the list of what blocks it is different, and the surprises are the interesting part.",
+   "p2": "Science Buddies published this on 17 December. Everything you need is already in the house.",
    "deep": [
     [
-     "Make it a measurement",
-     "Film the block in slow motion on your phone and watch which way the marshmallows move at the start and end of a push. Then open a free sensor app that shows the phone’s own accelerometer trace and give the phone the same push. The spikes line up with the marshmallow lurches."
+     "Set it up",
+     "Install any Wi-Fi analyser app that reports signal strength in dBm. About −15 dBm is a strong signal; −90 dBm is almost nothing. Stand in one fixed spot, write down the reading, and do not move your feet for the rest of the test."
     ],
     [
-     "Why the holes are at different heights",
-     "Three strands pointing in three directions is three axes, the same reason a phone chip measures x, y and z. A strand pointing up droops when you tilt the block, which is how the phone knows to rotate its screen."
+     "What to hold up between you and the router",
+     "Aluminium foil. A thick book. A plastic tub. A baking tray. A bowl of water. And a person — ask someone to stand between the phone and the router. Same position each time, note the dBm each time."
     ],
     [
-     "Spares",
-     "Spaghetti snaps. Keep a few strands ready, and use the thinnest marshmallows you can find so the droop stays small."
+     "Predict before you measure",
+     "Metal reflects radio. Water absorbs it, and you are mostly water. Dry wood and plastic barely notice it. Write your guesses down first; being wrong on one of them is the whole point of doing it."
+    ],
+    [
+     "Why the numbers are negative",
+     "dBm is a logarithmic scale measured against one milliwatt. Every 10 you drop means one tenth of the power. So −60 is not twice as weak as −30 — it is a thousand times weaker."
     ]
    ],
    "rel": [
-    "fallrhythm",
-    "exo",
-    "ledglasses"
+    "kilogram",
+    "brick",
+    "chilli"
    ],
-   "src": "Exploratorium Science Snacks, Spaghetti Accelerometer"
+   "src": "Science News Explores / Science Buddies, “Experiment: Which materials block a Wi-Fi signal?”, 17 Dec 2026",
+   "hot": 0,
+   "big": 0
   },
   {
-   "id": "ledglasses",
+   "id": "organs",
+   "dom": "life",
+   "lab": "Life · Spare parts",
+   "art": "organ",
+   "cap": "A human liver was kept alive outside a body for seven weeks",
+   "num": "7 weeks",
+   "nums": "a human liver, alive outside its donor, on a perfusion machine",
+   "p1": "A donated organ normally survives a matter of hours. Two results have stretched that: a human liver kept alive for seven weeks outside the donor's body by a machine pumping blood and nutrients through it, and pig kidneys supercooled and stored for more than a year.",
+   "p2": "MIT Technology Review listed this among the advances that just missed its 2027 breakthrough list.",
+   "deep": [
+    [
+     "Why hours matter so much",
+     "Thousands of donated organs go unused in the US every year. Sometimes the reason is simply that the organ ran out of time before it could be matched to someone who needed it."
+    ],
+    [
+     "Two opposite tricks",
+     "Perfusion keeps the organ working — warm, fed, doing its job, just outside a body. Supercooling goes the other way: chill it below freezing without letting ice actually form, because ice crystals tear cells apart from the inside."
+    ],
+    [
+     "Why it did not make the list",
+     "The cryopreservation work is in pigs. Nobody has yet made the jump to human organs and shown they still work after being transplanted. That gap is exactly why the editors left it off."
+    ]
+   ],
+   "rel": [
+    "chilli",
+    "riemann",
+    "calheat"
+   ],
+   "src": "MIT Technology Review, “Four not-quite-breakthroughs that will shape 2027”, 11 Dec 2026",
+   "hot": 0,
+   "big": 0
+  },
+  {
+   "id": "brick",
    "dom": "gadgets",
-   "lab": "Gadgets · The rules",
-   "hot": 0,
-   "big": 0,
-   "art": "ledglasses",
-   "cap": "Cover the light on Meta’s camera glasses and the camera shuts off. Europe wants more",
-   "num": "84%",
-   "nums": "Meta’s share of global smart-glasses shipments, according to IEEE Spectrum, which is why regulators in Europe are looking hard at its Ray-Ban Meta glasses",
-   "p1": "Ray-Ban Meta (Gen 2) glasses carry a 12-megapixel ultra-wide camera in one temple, five microphones (two in each arm and one by the nose pad), two open-ear speakers, 32 GB of storage and a battery Meta rates at up to 8 hours of typical use, with 48 more hours from the case and a 50 percent charge in 20 minutes. They record 3K video at 30 frames per second, 1080p at 60 and 720p at 120, and weigh 51 g in the standard frame. A small LED on the frame lights up when the camera is on, and IEEE Spectrum reported on 25 November that Meta’s software now disables the camera if that light is blocked or modified.",
-   "p2": "Why the rules matter: on 19 November the Dutch Data Protection Authority advised consumers not to buy smart glasses at all; Norway is planning a temporary ban in public places such as parks, beaches, museums and malls; and in Germany the group HateAid has filed a criminal complaint seeking a sales ban. Under EU data law, purely personal use is exempt, but post a clip publicly and the wearer becomes a “data controller” with legal duties.",
+   "lab": "Gadgets · Teardown",
+   "hot": 1,
+   "art": "brick",
+   "cap": "A $59 plastic square with no battery that locks you out of your own apps",
+   "num": "0",
+   "nums": "batteries, charging ports and subscriptions in it",
+   "p1": "Brick is a small square you stick on the fridge. Tap your phone against it and a chosen list of apps locks. The only way to unlock them is to go back and tap it again. It made TIME's Best Inventions of 2026.",
+   "p2": "There is no battery in it, and nothing to charge.",
    "deep": [
     [
-     "What reviewers found wrong",
-     "Tom’s Guide’s Mike Prospero, reviewing the Gen 2 in October 2025, found the camera “did have a tendency to wash out colors a bit”, that “there was no way that the speakers could compete against the noise of an approaching New York City subway”, that the glasses lack turn-by-turn directions, and that “Meta AI will use conversation history to deliver targeted ads”. His verdict still called them the best available, because “there’s no real competition at the moment.”"
+     "How it runs on nothing",
+     "Inside is an NFC chip — the same kind in a tap-to-pay card. Your phone puts out a small radio field when it looks for one. The chip harvests energy out of that field, wakes up, and sends back an ID. The phone is powering it for the half-second it is needed."
     ],
     [
-     "Designing around the law",
-     "Europe’s data regulators have floated brighter flashing lights that stop recording when covered, beeps while recording, a Bluetooth beacon that warns nearby phones, limits on continuous recording and live-streaming, and blurring faces on the device itself. The trade-offs IEEE Spectrum lists: bigger frames look worse, and a chip powerful enough to blur faces locally runs hot."
+     "The chip is not the clever part",
+     "All the locking happens in the phone's own screen-time settings, through a free app. The square does nothing but prove you physically went to it. The co-founder's argument: software limits fail because the unlock is always one tap away on the same device. They are “easy to bypass, and what actually works is adding friction.”"
     ],
     [
-     "The camera-free answer",
-     "Even Realities, a China-based maker named in the same report, sells glasses with no camera at all: a green micro-LED display of 640 × 350 pixels projected through the lens, 1,200 nits bright, letting 98 percent of outside light through, run from a 0.744 Wh battery that lasts about two days. No camera means no light to cover and no data-controller question."
+     "Specs",
+     "$59 one time, no subscription. Magnetic, so it sticks to metal. Works with iOS 18+ and Android 12+. One square can pair with any number of phones, so a household shares one."
+    ],
+    [
+     "What reviewers complain about",
+     "The price, for a square of plastic with no battery in it. Some users report the app's scheduling is unreliable. And the obvious hole: if you keep it in your pocket, it does nothing at all. It only works because you left it somewhere annoying."
     ]
    ],
    "rel": [
-    "exo",
-    "spaghetti",
-    "ai17"
+    "wifi",
+    "aicraft",
+    "kilogram"
    ],
-   "src": "IEEE Spectrum, Europe Takes a Hard Look at Smart Glasses, 25 Nov 2026 (Stephen Cousins) · Meta, Ray-Ban Meta (Gen 2) specifications · Tom’s Guide, Ray-Ban Meta (gen 2) review, 23 Oct 2025 (Mike Prospero) · Even Realities G2 spec sheet"
+   "src": "TIME Best Inventions 2026 · TechCrunch, 24 Jun 2026 · Tom's Guide and Consumer Reports hands-on reviews",
+   "big": 0
   },
   {
-   "id": "exo",
-   "dom": "gadgets",
-   "lab": "Gadgets · TIME 2026",
-   "hot": 0,
-   "big": 0,
-   "art": "exo",
-   "cap": "A 2.5 kg robot worn on the hips, a motor per leg, guessing your next step in 0.31 s",
-   "num": "22 N·m × 2",
-   "nums": "peak torque from the Hypershell X Ultra S’s two hip motors, up to 1,000 W together; what the maker calls an equivalent weight offset of 39 kg",
-   "p1": "TIME’s Best Inventions of 2026 includes the Hypershell X Ultra S, an exoskeleton that is really just a belt with two motors. Titanium-alloy hip levers and tubes sit over your hips, carbon-fibre levers run down the outside of each thigh to a strap, and a nylon shell covers the electronics. The whole thing weighs about 2.5 kg with battery, 1.7 kg without; it ships with two 72 Wh batteries. When you step, a multi-sensor pack reads your legs and a learned model the company calls HyperIntuition predicts what your legs will do next, then adds up to 22 N·m of torque at each hip within 0.31 seconds, which Hypershell says is 64.5 percent faster than the previous generation.",
-   "p2": "The numbers on the box: up to 30 km of walking on a charge in Eco mode, 13.8 km in Mountain mode, 35 km of cycling; assistance up to 25 km/h; twelve modes from Up Stairs to Dune and Snow; IP54 against dust and splashes; rated from −20 °C to 60 °C. Because it pushes only at the hip, it helps you swing your legs but does nothing for your knees.",
-   "deep": [
-    [
-     "What the reviewer found wrong",
-     "Tom’s Guide’s Richard Priday tested the previous model, the X Ultra, in September 2025 (the Ultra S itself has not yet had a hands-on review there). It got him up Berlin’s Devil’s Hill, but: “I have my reservations about the X Ultra’s controls”, since “there’s a single button on the exoskeleton itself”; it is “not enough to make you feel capable of walking straight up a wall and onto the ceiling”; and “you do require a reasonable level of mobility to begin with.” His bigger doubt: “I don’t think walking exoskeletons are going to become a commonplace device.”"
-    ],
-    [
-     "And the earlier one",
-     "TechRadar’s Paul Hatton, on the original Hypershell X: “There’s no getting around how silly it looks,” and when he stopped pedalling a bicycle “the exoskeleton wasn’t quick to release”, so the arms kept “trying to force my legs to move for a second or two.”"
-    ],
-    [
-     "The engineering trade",
-     "Each 72 Wh battery, about four or five phone batteries’ worth, is rated for up to 30 km of walking. Hip-only assistance keeps the weight and the price down but means the device is for people who can already walk, not a medical aid. TIME’s page compares the prediction software to the end-to-end driving systems in self-driving cars: it watches you and guesses the next move, rather than following fixed rules."
-    ]
-   ],
-   "rel": [
-    "ledglasses",
-    "fuselage",
-    "fallrhythm"
-   ],
-   "src": "TIME, Best Inventions of 2026: Hypershell X Ultra S, 15 Oct 2026 (Matthew Huff) · Hypershell, X Series specifications · Tom’s Guide, 7 Sep 2025 (Richard Priday) · TechRadar, May 2025 (Paul Hatton)"
-  },
-  {
-   "id": "ai17",
+   "id": "aicraft",
    "dom": "usingai",
-   "lab": "Using AI · Evidence",
-   "hot": 0,
-   "big": 0,
-   "art": "ai17",
-   "cap": "The students who got their answers from AI scored 17% worse on the test",
-   "num": "–17%",
-   "nums": "on the exam, after working with a chatbot",
-   "p1": "Nearly 1,000 high-school maths students in Turkey were split three ways: problem sets with a plain ChatGPT-style bot, with a version that only gave hints, or with books and notes. While the bot was there the chatbot group looked brilliant, doing 48% better on the problems. Then the AI was taken away for the exam. They scored 17% below the students who never had it.",
-   "p2": "Why: the paper’s own explanation is that students ‘attempt to use GPT-4 as a crutch’ during the problem sessions, so they never build the skill themselves.",
+   "lab": "Using AI · Quote",
+   "art": "aicraft",
+   "cap": "“Outsource the crap, not the craft”",
+   "p1": "Behavioural scientist Benjamin Lira Luttges at the University of Pennsylvania put it in six words. Do not hand over the things you enjoy and that give you meaning, he says, and decide which skills you want to protect. Trent Cash, a behavioural scientist at the University of Waterloo, adds the mechanism: if we offload a specific skill to AI, we are probably not going to retain that skill particularly well.",
+   "p2": "Why it is not scary: Cash also says humans are resilient, and he does not think AI is going to suddenly turn our brains to mush.",
    "deep": [
     [
-     "The hint-only version was different",
-     "Students who used the tutor that refused to give answers did 127% better in the sessions and then matched the book group on the exam. Same technology, different design, different result."
+     "The doctors who forgot",
+     "Doctors used an AI tool for three months to spot growths during colonoscopies. Back on their own, they did not detect the growths as well."
     ],
     [
-     "What the researchers concluded",
-     "The paper’s worry is that students use a plain chatbot ‘as a crutch’. The hint-only tutor, designed to guide students instead of directly giving answers, avoided the damage."
+     "The answers they stopped trying",
+     "People who used an AI tool to solve SAT questions were more likely to skip questions once the help was removed. The researchers called that particularly concerning, because persistence is key for learning."
     ],
     [
-     "Try it on yourself",
-     "Next hard problem, ask only for a hint, then close the chat and finish alone. See whether you still remember it a week later."
+     "Your list",
+     "Write down three skills you want to be yours at 20. Those never get outsourced. Everything else is fair game."
     ]
    ],
    "rel": [
-    "zeta",
-    "ledglasses",
-    "exo"
+    "riemann",
+    "brick",
+    "wifi"
    ],
-   "src": "PNAS, 25 Jun 2025, Bastani et al.: Generative AI without guardrails can harm learning (doi 10.1073/pnas.2422633122)"
+   "src": "Science News Explores, “Is AI making us dumber? Depends how it's used”, Meghan Rosen, 13 Oct 2026 · Cash et al., Trends in Cognitive Sciences, Aug 2026 · Lira et al., arXiv preprint, Feb 2026",
+   "hot": 0,
+   "big": 0
   }
  ]
 }

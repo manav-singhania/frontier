@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-26",
  "tiles": [
   {
    "id": "after",
@@ -264,9 +264,9 @@
    "cap": "“Outsource the crap, not the craft”",
    "lane": "usingai",
    "lab": "Using AI · Quote",
-   "src": "Science News Explores · Cash et al. 2026 · Lira Luttges et al. 2026",
+   "src": "Science News Explores, “Is AI making us dumber? Depends how it's used”, Meghan Rosen, 13 Oct 2026 · Cash et al., Trends in Cognitive Sciences, Aug 2026 · Lira et al., arXiv preprint, Feb 2026",
    "first": "2026-10-25",
-   "last": "2026-11-21",
+   "last": "2026-12-26",
    "editions": [
     "02b",
     "03",
@@ -278,7 +278,8 @@
     "19",
     "22",
     "25",
-    "28"
+    "28",
+    "30"
    ]
   },
   {
@@ -569,17 +570,18 @@
   },
   {
    "id": "roman",
-   "cap": "NASA's next giant telescope passed checkout. It sees 100 million times fainter than you.",
+   "cap": "A new telescope photographed a nebula in nine hours. Older ones would have needed a month.",
    "lane": "space",
-   "lab": "",
-   "src": "NASA Goddard · Hubble mission team",
+   "lab": "Space · First light",
+   "src": "NASA, “NASA Releases First Images From Nancy Grace Roman Space Telescope”, 7 Dec 2026",
    "first": "2026-10-26",
-   "last": "2026-11-15",
+   "last": "2026-12-26",
    "editions": [
     "03",
     "03b",
     "04",
-    "23"
+    "23",
+    "30"
    ]
   },
   {
@@ -1808,14 +1810,15 @@
   {
    "id": "moonfall",
    "first": "2026-11-04",
-   "last": "2026-11-04",
+   "last": "2026-12-26",
    "editions": [
-    "12"
+    "12",
+    "30"
    ],
-   "cap": "The Moon is falling. Every second it drops about 1/20 of an inch, and keeps missing Earth",
+   "cap": "Three rocket-powered drones will hop around the Moon's south pole",
    "lane": "space",
-   "lab": "Physics · Gravity",
-   "src": "The Feynman Lectures on Physics, Vol. I, Ch. 7: The Theory of Gravitation (Caltech)"
+   "lab": "Space · Hardware",
+   "src": "NASA/JPL, “NASA's MoonFall Lunar Drones Taking Shape at JPL”, 23 Dec 2026"
   },
   {
    "id": "cirqa",
@@ -3215,15 +3218,16 @@
   },
   {
    "id": "brick",
-   "cap": "A $59 concrete-grey puck with no battery. Tap your phone on it, or your apps stay locked",
+   "cap": "A $59 plastic square with no battery that locks you out of your own apps",
    "lane": "gadgets",
-   "lab": "Gadgets · TIME 2026",
-   "src": "TIME Best Inventions 2026 (Daniel Varghese): Brick · getbrick.com product page and FAQ · Tom’s Guide review (Ashley Thieme, 2 Oct 2026)",
+   "lab": "Gadgets · Teardown",
+   "src": "TIME Best Inventions 2026 · TechCrunch, 24 Jun 2026 · Tom's Guide and Consumer Reports hands-on reviews",
    "first": "2026-11-15",
-   "last": "2026-11-16",
+   "last": "2026-12-26",
    "editions": [
     "23",
-    "24"
+    "24",
+    "30"
    ]
   },
   {
@@ -4111,6 +4115,102 @@
    "last": "2026-11-28",
    "editions": [
     "29"
+   ]
+  },
+  {
+   "id": "curiosity",
+   "cap": "A rover built to last two years just became the longest-serving machine on another world",
+   "lane": "space",
+   "lab": "Space · Record",
+   "src": "NASA/JPL, “NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission”, 23 Dec 2026",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "editions": [
+    "30"
+   ]
+  },
+  {
+   "id": "riemann",
+   "cap": "The most famous unsolved problem in mathematics looks solved — by a person and an AI together",
+   "lane": "numbers",
+   "lab": "Numbers · The big one",
+   "src": "Science News Explores, “Math's biggest mystery appears solved — with some help from AI”, Emily Conover & Kathryn Hulick, 18 Dec 2026",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "editions": [
+    "30"
+   ]
+  },
+  {
+   "id": "gagan2",
+   "cap": "India's first spaceflight test slipped again. The hold-up is the parachutes.",
+   "lane": "space",
+   "lab": "India · Space",
+   "src": "PIB / Department of Space, Lok Sabha written reply by Dr Jitendra Singh, 23 Dec 2026 · ISRO, Integrated Main Parachute Air Drop Test",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "editions": [
+    "30"
+   ]
+  },
+  {
+   "id": "calheat",
+   "cap": "The sea off California has been in a heat wave for a year — and this month it hit 5 °C above normal",
+   "lane": "earth",
+   "lab": "Earth · Ocean",
+   "src": "NASA Earth Observatory, “Record Heat in California's Coastal Waters”, Lindsey Doermann, 14 Dec 2026",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "editions": [
+    "30"
+   ]
+  },
+  {
+   "id": "chilli",
+   "cap": "In mice, chilli slows weight gain — and NTU found the burn has nothing to do with it",
+   "lane": "sg",
+   "lab": "Singapore · Food science",
+   "src": "NTU Singapore, “NTU Singapore scientists uncover chilli fights weight gain without the burn”, 21 Dec 2026 · Nutrients, 4 Nov 2026",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "editions": [
+    "30"
+   ]
+  },
+  {
+   "id": "kilogram",
+   "cap": "Until 2019 the kilogram was a lump of metal in a vault near Paris. Now it is a number.",
+   "lane": "matter",
+   "lab": "Physics · Measurement",
+   "src": "NIST, “SI Redefinition: The Kilogram” and “The Kibble Balance”",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "editions": [
+    "30"
+   ]
+  },
+  {
+   "id": "wifi",
+   "cap": "Find out what in your house is eating the Wi-Fi. You need a phone and some kitchen foil.",
+   "lane": "try",
+   "lab": "Try it · Your phone",
+   "src": "Science News Explores / Science Buddies, “Experiment: Which materials block a Wi-Fi signal?”, 17 Dec 2026",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "editions": [
+    "30"
+   ]
+  },
+  {
+   "id": "organs",
+   "cap": "A human liver was kept alive outside a body for seven weeks",
+   "lane": "life",
+   "lab": "Life · Spare parts",
+   "src": "MIT Technology Review, “Four not-quite-breakthroughs that will shape 2027”, 11 Dec 2026",
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "editions": [
+    "30"
    ]
   }
  ]
